@@ -9,9 +9,13 @@ const COLOR_MAP: Record<string, string> = {
   // French
   noir: '#000000',
   blanc: '#ffffff',
-  // Italian (ready for when it is added)
+  // Italian
   nero: '#000000',
   bianco: '#ffffff',
+  // German
+  schwarz: '#000000',
+  weiss: '#ffffff',
+  'weiß': '#ffffff',
 };
 
 export function normalizeSwatchColor(name: string): string | null {
@@ -22,7 +26,7 @@ export function normalizeSwatchColor(name: string): string | null {
   return lower || null;
 }
 
-const COLOR_OPTION_NAMES = ['color', 'couleur', 'colore'];
+const COLOR_OPTION_NAMES = ['color', 'couleur', 'colore', 'farbe'];
 
 function isColorOption(optionName: string): boolean {
   return COLOR_OPTION_NAMES.includes(optionName.toLowerCase());

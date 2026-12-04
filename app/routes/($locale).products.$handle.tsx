@@ -247,8 +247,8 @@ export default function Product() {
               >
                 <Await resolve={recommendations}>
                   {(recs: any[]) => {
-                    const COLOR_NAMES = new Set(['color', 'couleur', 'colore']);
-                    const BLACK_TERMS = new Set(['black', 'noir', 'nero']);
+                    const COLOR_NAMES = new Set(['color', 'couleur', 'colore', 'farbe']);
+                    const BLACK_TERMS = new Set(['black', 'noir', 'nero', 'schwarz']);
                     const WHITE_TERMS = new Set(['white', 'blanc', 'bianco']);
 
                     const tiles = recs

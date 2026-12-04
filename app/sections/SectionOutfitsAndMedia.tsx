@@ -56,12 +56,12 @@ export function SectionOutfitsAndMedia(props: SectionOutfitsAndMediaFragment) {
 
     for (const variant of variants) {
       const colorOpt = variant.selectedOptions?.find((opt) =>
-        ['color', 'colour', 'couleur', 'colore'].includes(opt?.name?.toLowerCase() ?? ''),
+        ['color', 'colour', 'couleur', 'colore', 'farbe'].includes(opt?.name?.toLowerCase() ?? ''),
       );
 
       const rawColor = colorOpt?.value?.toLowerCase();
 
-      const isBlack = rawColor === 'black' || rawColor === 'noir' || rawColor === 'nero';
+      const isBlack = rawColor === 'black' || rawColor === 'noir' || rawColor === 'nero' || rawColor === 'schwarz';
       const isWhite = rawColor === 'white' || rawColor === 'blanc' || rawColor === 'bianco';
 
       if (isBlack) {
@@ -135,7 +135,7 @@ export function SectionOutfitsAndMedia(props: SectionOutfitsAndMediaFragment) {
                   : null;
 
               const colorOption = variant.selectedOptions?.find((opt) =>
-                ['color', 'colour', 'couleur'].includes(
+                ['color', 'colour', 'couleur', 'colore', 'farbe'].includes(
                   opt?.name?.toLowerCase() ?? '',
                 ),
               );

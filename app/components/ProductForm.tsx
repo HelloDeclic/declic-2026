@@ -152,7 +152,7 @@ function renderOption(option: any, navigate: ReturnType<typeof useNavigate>) {
           } = value;
           const isColorOption =
             typeof option.name === 'string' &&
-            ['color', 'colour', 'couleur', 'colore'].includes(
+            ['color', 'colour', 'couleur', 'colore', 'farbe'].includes(
               option.name.toLowerCase(),
             );
 

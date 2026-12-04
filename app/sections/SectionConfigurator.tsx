@@ -34,7 +34,7 @@ type OptionSelection = {size: string | null; color: string | null};
 const WELCOME_KEY = 'hasSeenConfiguratorWelcome';
 
 // Option names that represent a color — everything else is treated as a size.
-const COLOR_OPT_NAMES = new Set(['color', 'couleur', 'colore']);
+const COLOR_OPT_NAMES = new Set(['color', 'couleur', 'colore', 'farbe']);
 
 // Reads directly from product.options — not paginated, always complete.
 function getOptionValues(
@@ -71,7 +71,8 @@ function resolveVariant(
       !color ||
       opts['color'] === color ||
       opts['couleur'] === color ||
-      opts['colore'] === color;
+      opts['colore'] === color ||
+      opts['farbe'] === color;
     return sizeOk && colorOk;
   });
 
@@ -115,7 +116,8 @@ function hasAvailableVariant(
       !color ||
       opts['color'] === color ||
       opts['couleur'] === color ||
-      opts['colore'] === color;
+      opts['colore'] === color ||
+      opts['farbe'] === color;
 
     return sizeOk && colorOk;
   });
@@ -144,7 +146,8 @@ function hasColorVariant(
       !color ||
       opts['color'] === color ||
       opts['couleur'] === color ||
-      opts['colore'] === color;
+      opts['colore'] === color ||
+      opts['farbe'] === color;
 
     return sizeOk && colorOk;
   });
@@ -156,12 +159,20 @@ export function SectionConfigurator(props: SectionConfiguratorFragment) {
   const {open} = useAside();
   const {t} = useTranslation();
 
-  const tops = (props.tops_collection?.reference?.products?.nodes ??
-    []) as ProductNode[];
-  const bottoms = (props.bottoms_collection?.reference?.products?.nodes ??
-    []) as ProductNode[];
-  const sleeves = (props.sleeves_collection?.reference?.products?.nodes ??
-    []) as ProductNode[];
+  // Only pieces that have a 3D model can be shown in the configurator.
+  // Other products in these collections (e.g. kits) are left out.
+  const hasModel = (p: ProductNode) => Boolean(p.model?.reference);
+  const tops = (
+    (props.tops_collection?.reference?.products?.nodes ?? []) as ProductNode[]
+  ).filter(hasModel);
+  const bottoms = (
+    (props.bottoms_collection?.reference?.products?.nodes ??
+      []) as ProductNode[]
+  ).filter(hasModel);
+  const sleeves = (
+    (props.sleeves_collection?.reference?.products?.nodes ??
+      []) as ProductNode[]
+  ).filter(hasModel);
 
   // 'none' is the sentinel written to the URL when a user explicitly deselects a product.
   // Without it, the absence of a param would fall back to the first product.
@@ -250,7 +261,8 @@ export function SectionConfigurator(props: SectionConfiguratorFragment) {
       .flatMap((o) => o.values);
     const nextProductColors = getOptionValues(nextProduct, 'color')
       .concat(getOptionValues(nextProduct, 'couleur'))
-      .concat(getOptionValues(nextProduct, 'colore'));
+      .concat(getOptionValues(nextProduct, 'colore'))
+      .concat(getOptionValues(nextProduct, 'farbe'));
 
     setAllOptions((prev) => ({
       ...prev,
@@ -310,7 +322,8 @@ export function SectionConfigurator(props: SectionConfiguratorFragment) {
     .flatMap((o) => o.values);
   const colors = getOptionValues(activeProduct, 'color')
     .concat(getOptionValues(activeProduct, 'couleur'))
-    .concat(getOptionValues(activeProduct, 'colore'));
+    .concat(getOptionValues(activeProduct, 'colore'))
+    .concat(getOptionValues(activeProduct, 'farbe'));
 
   // Default to the first available color when none is explicitly chosen
   const effectiveColor = activeOptions.color ?? colors[0] ?? null;
@@ -340,7 +353,8 @@ export function SectionConfigurator(props: SectionConfiguratorFragment) {
     .map(({product, opts}) => {
       const productColors = getOptionValues(product, 'color')
         .concat(getOptionValues(product, 'couleur'))
-        .concat(getOptionValues(product, 'colore'));
+        .concat(getOptionValues(product, 'colore'))
+        .concat(getOptionValues(product, 'farbe'));
       const color = opts.color ?? productColors[0] ?? null;
       return resolveVariant(product, opts.size, color);
     })
@@ -365,7 +379,8 @@ export function SectionConfigurator(props: SectionConfiguratorFragment) {
           const isSelected = product.handle === active.selectedHandle;
           const productColors = getOptionValues(product, 'color')
             .concat(getOptionValues(product, 'couleur'))
-            .concat(getOptionValues(product, 'colore'));
+            .concat(getOptionValues(product, 'colore'))
+            .concat(getOptionValues(product, 'farbe'));
           const previewColor = activeOptions.color ?? productColors[0] ?? null;
           const previewVariant = resolveVariant(product, null, previewColor);
           const image = previewVariant?.image ?? product.featuredImage;

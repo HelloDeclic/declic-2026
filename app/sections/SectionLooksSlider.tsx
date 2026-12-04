@@ -84,7 +84,7 @@ export function SectionLooksSlider(props: SectionLooksSliderFragment) {
               const extractColor = (variant: any) => {
                 if (!variant?.selectedOptions) return null;
                 const colorOpt = variant.selectedOptions.find((opt: any) =>
-                  ['color', 'couleur', 'colore'].includes(opt?.name?.toLowerCase() ?? ''),
+                  ['color', 'couleur', 'colore', 'farbe'].includes(opt?.name?.toLowerCase() ?? ''),
                 );
                 return colorOpt?.value ?? null;
               };

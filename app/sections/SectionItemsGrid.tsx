@@ -13,7 +13,7 @@ type CategoryFilter = 'all' | ItemCategory;
 
 // Shopify translates option names per locale — match all known translations.
 // Add the translation for each new language here (e.g. 'colore' for Italian).
-const COLOR_OPTION_NAMES = new Set(['color', 'couleur', 'colore']);
+const COLOR_OPTION_NAMES = new Set(['color', 'couleur', 'colore', 'farbe']);
 
 export function SectionItemsGrid(props: SectionItemsGridFragment) {
   const section = parseSection<SectionItemsGridFragment, {}>(props);
