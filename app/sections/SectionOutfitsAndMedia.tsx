@@ -54,8 +54,14 @@ export function SectionOutfitsAndMedia(props: SectionOutfitsAndMediaFragment) {
   for (const product of products) {
     // Kits (products tagged "kit") are not individual pieces: keep them
     // out of this grid.
-    const isKit = (product.tags ?? []).some(
-      (tag) => tag.toLowerCase() === 'kit',
+    // parseSection turns each tag string into an object of its characters,
+    // so rebuild the text before comparing.
+    const tagText = (tag: unknown) =>
+      typeof tag === 'string'
+        ? tag
+        : Object.values((tag ?? {}) as Record<string, string>).join('');
+    const isKit = ((product.tags ?? []) as unknown[]).some(
+      (tag) => tagText(tag).toLowerCase() === 'kit',
     );
     if (isKit) continue;
 
