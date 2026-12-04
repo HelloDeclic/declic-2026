@@ -1,6 +1,6 @@
 import {redirect, useLoaderData, Link, Await, useLocation} from 'react-router';
 import type {Route} from './+types/products.$handle';
-import {buildSeoMeta} from '~/lib/seo';
+import {buildSeoMeta, pageUrl, productJsonLd} from '~/lib/seo';
 import {
   getSelectedProductOptions,
   Analytics,
@@ -28,11 +28,24 @@ import {getCurrentLocale} from '~/lib/i18n';
 
 export const meta: Route.MetaFunction = ({data, location}) => {
   const product = data?.product;
+  const variant = product?.selectedOrFirstAvailableVariant;
   return buildSeoMeta({
     title: product?.seo?.title || `DECLIC | ${product?.title ?? ''}`,
     description: product?.seo?.description || product?.description,
     pathname: location.pathname,
-    image: product?.selectedOrFirstAvailableVariant?.image?.url,
+    image: variant?.image?.url,
+    jsonLd: product
+      ? productJsonLd({
+          name: product.title,
+          description: product.seo?.description || product.description,
+          url: pageUrl(location.pathname),
+          image: variant?.image?.url,
+          sku: variant?.sku,
+          price: variant?.price?.amount,
+          currency: variant?.price?.currencyCode,
+          available: variant?.availableForSale,
+        })
+      : undefined,
   });
 };
 

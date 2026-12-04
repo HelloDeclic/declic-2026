@@ -6,6 +6,12 @@ import {SUPPORTED_LOCALES, getCurrentLocale} from '~/lib/i18n';
  */
 export const SITE_URL = 'https://declicworld.com';
 
+/** Brand profiles, listed in the brand's structured data (sameAs). */
+export const BRAND_PROFILES = [
+  'https://www.instagram.com/declic.world/',
+  'https://www.linkedin.com/company/declicworld',
+];
+
 /** Maximum length search engines usually display for a meta description. */
 const DESCRIPTION_MAX_LENGTH = 160;
 
@@ -61,11 +67,14 @@ export function buildSeoMeta({
   description,
   pathname,
   image,
+  jsonLd,
 }: {
   title: string;
   description?: string | null;
   pathname: string;
   image?: string | null;
+  /** Structured data (schema.org) added as <script type="application/ld+json">. */
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
 }) {
   const current = getCurrentLocale(pathname);
 
@@ -81,7 +90,7 @@ export function buildSeoMeta({
 
   const metaDescription = truncateDescription(description);
 
-  const tags: Array<Record<string, string>> = [
+  const tags: Array<Record<string, unknown>> = [
     {title},
     {property: 'og:title', content: title},
     {property: 'og:type', content: 'website'},
@@ -118,5 +127,72 @@ export function buildSeoMeta({
     href: urlFor(defaultLocale?.pathPrefix ?? ''),
   });
 
+  for (const data of Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : []) {
+    tags.push({'script:ld+json': data});
+  }
+
   return tags;
+}
+
+/** schema.org data describing the brand (shown by Google as a brand panel). */
+export function organizationJsonLd(logoUrl?: string | null) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'DECLIC',
+    url: SITE_URL,
+    ...(logoUrl ? {logo: logoUrl} : {}),
+    email: 'hello@declicworld.com',
+    sameAs: BRAND_PROFILES,
+  };
+}
+
+/** schema.org data for a product page (price, availability, brand). */
+export function productJsonLd({
+  name,
+  description,
+  url,
+  image,
+  sku,
+  price,
+  currency,
+  available,
+}: {
+  name: string;
+  description?: string | null;
+  url: string;
+  image?: string | null;
+  sku?: string | null;
+  price?: string | null;
+  currency?: string | null;
+  available?: boolean | null;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name,
+    ...(description ? {description: truncateDescription(description)} : {}),
+    ...(image ? {image: [image]} : {}),
+    ...(sku ? {sku} : {}),
+    brand: {'@type': 'Brand', name: 'DECLIC'},
+    ...(price && currency
+      ? {
+          offers: {
+            '@type': 'Offer',
+            url,
+            price,
+            priceCurrency: currency,
+            itemCondition: 'https://schema.org/NewCondition',
+            availability: available
+              ? 'https://schema.org/InStock'
+              : 'https://schema.org/OutOfStock',
+          },
+        }
+      : {}),
+  };
+}
+
+/** Absolute URL of the current page, without query string. */
+export function pageUrl(pathname: string) {
+  return `${SITE_URL}${pathname === '/' ? '/' : pathname}`;
 }

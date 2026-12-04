@@ -1,13 +1,22 @@
 // app/routes/($locale)._index.tsx
 import {useLoaderData} from 'react-router';
 import type {Route} from './+types/($locale)._index';
-import {buildSeoMeta, getHomeSeo} from '~/lib/seo';
+import {buildSeoMeta, getHomeSeo, organizationJsonLd} from '~/lib/seo';
 
 import {Sections, SECTIONS_FRAGMENT} from '~/sections/Sections';
 
-export const meta: Route.MetaFunction = ({location}) => {
+export const meta: Route.MetaFunction = ({location, matches}) => {
   const {title, description} = getHomeSeo(location.pathname);
-  return buildSeoMeta({title, description, pathname: location.pathname});
+  const rootData = matches.find((m) => m?.id === 'root')?.data as
+    | {header?: {shop?: {brand?: {logo?: {image?: {url?: string}}}}}}
+    | undefined;
+  const logoUrl = rootData?.header?.shop?.brand?.logo?.image?.url;
+  return buildSeoMeta({
+    title,
+    description,
+    pathname: location.pathname,
+    jsonLd: organizationJsonLd(logoUrl),
+  });
 };
 
 export async function loader({context, params}: Route.LoaderArgs) {
