@@ -249,7 +249,7 @@ export default function Product() {
                   {(recs: any[]) => {
                     const COLOR_NAMES = new Set(['color', 'couleur', 'colore', 'farbe']);
                     const BLACK_TERMS = new Set(['black', 'noir', 'nero', 'schwarz']);
-                    const WHITE_TERMS = new Set(['white', 'blanc', 'bianco']);
+                    const WHITE_TERMS = new Set(['white', 'blanc', 'bianco', 'weiss', 'weiß']);
 
                     const tiles = recs
                       .slice(0, 8)

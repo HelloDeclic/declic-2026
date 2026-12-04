@@ -89,11 +89,22 @@ export function SectionItemsGrid(props: SectionItemsGridFragment) {
           }
         }
 
-        return Array.from(byColor.entries()).map(([colorKey, variant]) => ({
-          product,
-          variant,
-          colorKey,
-        }));
+        // One tile per color, but only when colors have their own image:
+        // if two colors would show the same picture (e.g. a kit whose
+        // variants share one photo), show the product once.
+        const seenImages = new Set<string>();
+        return Array.from(byColor.entries())
+          .filter(([, variant]) => {
+            const url = variant.image?.url ?? product.featuredImage?.url ?? '';
+            if (seenImages.has(url)) return false;
+            seenImages.add(url);
+            return true;
+          })
+          .map(([colorKey, variant]) => ({
+            product,
+            variant,
+            colorKey,
+          }));
       }),
     [allProducts],
   );

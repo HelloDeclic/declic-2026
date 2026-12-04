@@ -52,6 +52,13 @@ export function SectionOutfitsAndMedia(props: SectionOutfitsAndMediaFragment) {
   // Collect all black / white variants across the collection
 
   for (const product of products) {
+    // Kits (products tagged "kit") are not individual pieces: keep them
+    // out of this grid.
+    const isKit = (product.tags ?? []).some(
+      (tag) => tag.toLowerCase() === 'kit',
+    );
+    if (isKit) continue;
+
     const variants = product.variants?.nodes ?? [];
 
     for (const variant of variants) {
@@ -62,7 +69,12 @@ export function SectionOutfitsAndMedia(props: SectionOutfitsAndMediaFragment) {
       const rawColor = colorOpt?.value?.toLowerCase();
 
       const isBlack = rawColor === 'black' || rawColor === 'noir' || rawColor === 'nero' || rawColor === 'schwarz';
-      const isWhite = rawColor === 'white' || rawColor === 'blanc' || rawColor === 'bianco';
+      const isWhite =
+        rawColor === 'white' ||
+        rawColor === 'blanc' ||
+        rawColor === 'bianco' ||
+        rawColor === 'weiss' ||
+        rawColor === 'weiß';
 
       if (isBlack) {
         blackTiles.push({product, variant, colorKey: 'black'});
