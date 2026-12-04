@@ -96,6 +96,20 @@ export default function Page() {
 
       {/* Render metaobject sections chosen on the page metafield */}
       {page.sections && <Sections sections={page.sections} />}
+
+      {/* Pages without sections (e.g. articles written in Shopify's page
+          editor) show their title and text instead of an empty page. */}
+      {!page.sections && page.body && (
+        <section className="section-main h-fit">
+          <article className="col-span-6 lg:col-span-6 lg:col-start-4 flex flex-col gap-6 py-8">
+            <h1 className="text-title">{page.title}</h1>
+            <div
+              className="page-body flex flex-col gap-4"
+              dangerouslySetInnerHTML={{__html: page.body}}
+            />
+          </article>
+        </section>
+      )}
     </div>
   );
 }
