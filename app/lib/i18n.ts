@@ -14,6 +14,7 @@ export interface LocaleEntry extends I18nLocale {
 // Add a new entry here to make a new language appear in the switcher automatically.
 export const SUPPORTED_LOCALES: LocaleEntry[] = [
   {language: 'EN', country: 'CH', pathPrefix: '',       label: 'EN'},
+  {language: 'DE', country: 'CH', pathPrefix: '/DE-CH', label: 'DE'},
   {language: 'FR', country: 'CH', pathPrefix: '/FR-CH', label: 'FR'},
   {language: 'IT', country: 'CH', pathPrefix: '/IT-CH', label: 'IT'},
 ];

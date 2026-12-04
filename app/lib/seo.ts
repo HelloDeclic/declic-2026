@@ -1,0 +1,122 @@
+import {SUPPORTED_LOCALES, getCurrentLocale} from '~/lib/i18n';
+
+/**
+ * Public URL of the storefront. Used to build absolute canonical and hreflang
+ * URLs, which search engines expect to be absolute.
+ */
+export const SITE_URL = 'https://declicworld.com';
+
+/** Maximum length search engines usually display for a meta description. */
+const DESCRIPTION_MAX_LENGTH = 160;
+
+/** Default home page title and description, per language. */
+const HOME_SEO: Record<string, {title: string; description: string}> = {
+  EN: {
+    title: 'DECLIC | Swiss Modular Sustainable Fashion',
+    description:
+      'Swiss modular fashion brand: 9 pieces that connect to create over 200 looks. Designed for longevity in TENCEL™, OEKO-TEX® certified, made in Portugal.',
+  },
+  DE: {
+    title: 'DECLIC | Modulare nachhaltige Mode aus der Schweiz',
+    description:
+      'Modulare Mode aus der Schweiz: 9 Teile, die sich zu über 200 Looks verbinden. Langlebig, aus TENCEL™, OEKO-TEX® zertifiziert, hergestellt in Portugal.',
+  },
+  FR: {
+    title: 'DECLIC | Mode modulable et durable suisse',
+    description:
+      'Marque suisse de mode modulable : 9 pièces qui se connectent pour créer plus de 200 looks. Conçues pour durer en TENCEL™, certifiées OEKO-TEX®, fabriquées au Portugal.',
+  },
+  IT: {
+    title: 'DECLIC | Moda modulare e sostenibile svizzera',
+    description:
+      'Marchio svizzero di moda modulare: 9 capi che si collegano per creare oltre 200 look. Pensati per durare, in TENCEL™, certificati OEKO-TEX®, prodotti in Portogallo.',
+  },
+};
+
+export function getHomeSeo(pathname: string) {
+  const {language} = getCurrentLocale(pathname);
+  return HOME_SEO[language] ?? HOME_SEO.EN;
+}
+
+/** Collapses whitespace and shortens text to a meta-description length. */
+export function truncateDescription(text?: string | null): string {
+  const clean = (text ?? '').replace(/\s+/g, ' ').trim();
+  if (clean.length <= DESCRIPTION_MAX_LENGTH) return clean;
+  const cut = clean.slice(0, DESCRIPTION_MAX_LENGTH - 1);
+  return cut.slice(0, cut.lastIndexOf(' ')).trim() + '…';
+}
+
+/**
+ * Builds the SEO meta descriptors for a page:
+ * - <title> and meta description (from Shopify SEO fields, with fallbacks)
+ * - Open Graph tags for social sharing
+ * - a canonical URL that keeps the current language prefix
+ * - hreflang alternates for every supported language, plus x-default
+ *
+ * `pathname` is the current URL path (location.pathname), including any
+ * locale prefix such as /FR-CH.
+ */
+export function buildSeoMeta({
+  title,
+  description,
+  pathname,
+  image,
+}: {
+  title: string;
+  description?: string | null;
+  pathname: string;
+  image?: string | null;
+}) {
+  const current = getCurrentLocale(pathname);
+
+  // Path without the locale prefix, e.g. /products/top-1-wh
+  const basePath =
+    current.pathPrefix !== '' &&
+    pathname.toUpperCase().startsWith(current.pathPrefix.toUpperCase())
+      ? pathname.slice(current.pathPrefix.length) || '/'
+      : pathname || '/';
+
+  const urlFor = (pathPrefix: string) =>
+    `${SITE_URL}${pathPrefix}${basePath === '/' && pathPrefix ? '' : basePath}`;
+
+  const metaDescription = truncateDescription(description);
+
+  const tags: Array<Record<string, string>> = [
+    {title},
+    {property: 'og:title', content: title},
+    {property: 'og:type', content: 'website'},
+    {property: 'og:url', content: urlFor(current.pathPrefix)},
+    {property: 'og:site_name', content: 'DECLIC'},
+    {tagName: 'link', rel: 'canonical', href: urlFor(current.pathPrefix)},
+  ];
+
+  if (metaDescription) {
+    tags.push(
+      {name: 'description', content: metaDescription},
+      {property: 'og:description', content: metaDescription},
+    );
+  }
+
+  if (image) {
+    tags.push({property: 'og:image', content: image});
+  }
+
+  for (const locale of SUPPORTED_LOCALES) {
+    tags.push({
+      tagName: 'link',
+      rel: 'alternate',
+      hrefLang: `${locale.language.toLowerCase()}-${locale.country}`,
+      href: urlFor(locale.pathPrefix),
+    });
+  }
+
+  const defaultLocale = SUPPORTED_LOCALES.find((l) => l.pathPrefix === '');
+  tags.push({
+    tagName: 'link',
+    rel: 'alternate',
+    hrefLang: 'x-default',
+    href: urlFor(defaultLocale?.pathPrefix ?? ''),
+  });
+
+  return tags;
+}

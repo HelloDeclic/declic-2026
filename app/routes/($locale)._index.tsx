@@ -1,13 +1,13 @@
 // app/routes/($locale)._index.tsx
 import {useLoaderData} from 'react-router';
 import type {Route} from './+types/($locale)._index';
+import {buildSeoMeta, getHomeSeo} from '~/lib/seo';
 
 import {Sections, SECTIONS_FRAGMENT} from '~/sections/Sections';
 
-export const meta: Route.MetaFunction = ({data}) => {
-  const title = `${data.shop.name}`;
-
-  return [{title}];
+export const meta: Route.MetaFunction = ({location}) => {
+  const {title, description} = getHomeSeo(location.pathname);
+  return buildSeoMeta({title, description, pathname: location.pathname});
 };
 
 export async function loader({context, params}: Route.LoaderArgs) {

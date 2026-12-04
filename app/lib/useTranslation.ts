@@ -3,6 +3,7 @@ import {getCurrentLocale} from '~/lib/i18n';
 import en from '~/i18n/en.json';
 import fr from '~/i18n/fr.json';
 import it from '~/i18n/it.json';
+import de from '~/i18n/de.json';
 
 type Messages = typeof en;
 
@@ -10,6 +11,7 @@ const localeMessages: Record<string, Messages> = {
   EN: en,
   FR: fr,
   IT: it,
+  DE: de,
 };
 
 export function useTranslation() {

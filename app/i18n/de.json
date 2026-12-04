@@ -1,0 +1,61 @@
+{
+  "cart": {
+    "title": "WARENKORB",
+    "summary": "Übersicht",
+    "subtotal": "Zwischensumme",
+    "total": "Total",
+    "couponCode": "Gutscheincode",
+    "giftCardCode": "Geschenkkartencode",
+    "apply": "Anwenden",
+    "remove": "Entfernen",
+    "order": "Bestellen",
+    "empty": "Dein Warenkorb ist noch leer. Leg los!",
+    "continueShopping": "Weiter einkaufen",
+    "loading": "Warenkorb wird geladen ...",
+    "appliedGiftCards": "Angewendete Geschenkkarte(n)"
+  },
+  "product": {
+    "addToCart": "In den Warenkorb",
+    "soldOut": "Ausverkauft",
+    "backToShop": "Zurück zum Shop",
+    "completeYourLook": "Vervollständige deinen Look"
+  },
+  "collection": {
+    "all": "Alle"
+  },
+  "configurator": {
+    "selectCategory": "Wähle eine Kategorie, um dein Outfit zu gestalten",
+    "introTitle": "Stelle dein Outfit zusammen",
+    "introDescription": "Stelle dein Outfit zusammen, Teil für Teil, Klick für Klick. Wähle dein Basistop, deine Ärmel und dein Unterteil. Gestalte jedes Teil in der Farbe deiner Wahl und sieh, wie deine Kreation zum Leben erwacht. Jeder Klick verbindet und zeigt, wer du bist.",
+    "startCreating": "Jetzt gestalten"
+  },
+  "search": {
+    "title": "SUCHE",
+    "placeholder": "Suchen",
+    "button": "Suchen",
+    "loading": "Wird geladen...",
+    "articles": "Artikel",
+    "collections": "Kollektionen",
+    "pages": "Seiten",
+    "products": "Produkte",
+    "noResultsFor": "Keine Ergebnisse für",
+    "viewAllResultsFor": "Alle Ergebnisse anzeigen für"
+  },
+  "nav": {
+    "menu": "MENÜ",
+    "backToTop": "Nach oben",
+    "close": "Schliessen"
+  },
+  "footer": {
+    "pages": "Seiten",
+    "legal": "Rechtliches",
+    "findUs": "Finde uns",
+    "contact": "Kontakt",
+    "contactUs": "Kontakt"
+  },
+  "errors": {
+    "notFound": "Seite nicht gefunden",
+    "notFoundDescription": "Die gesuchte Seite existiert nicht.",
+    "backToHome": "Zurück zur Startseite →"
+  }
+}

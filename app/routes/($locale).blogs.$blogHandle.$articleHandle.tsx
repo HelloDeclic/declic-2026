@@ -1,10 +1,17 @@
 import {useLoaderData} from 'react-router';
 import type {Route} from './+types/blogs.$blogHandle.$articleHandle';
+import {buildSeoMeta} from '~/lib/seo';
 import {Image} from '@shopify/hydrogen';
 import {redirectIfHandleIsLocalized} from '~/lib/redirect';
 
-export const meta: Route.MetaFunction = ({data}) => {
-  return [{title: `DECLIC | ${data?.article.title ?? ''} article`}];
+export const meta: Route.MetaFunction = ({data, location}) => {
+  const article = data?.article;
+  return buildSeoMeta({
+    title: article?.seo?.title || `DECLIC | ${article?.title ?? ''}`,
+    description: article?.seo?.description,
+    pathname: location.pathname,
+    image: article?.image?.url,
+  });
 };
 
 export async function loader(args: Route.LoaderArgs) {

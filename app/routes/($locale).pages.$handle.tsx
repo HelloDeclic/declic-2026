@@ -1,13 +1,19 @@
 import {useLoaderData} from 'react-router';
 import type {Route} from './+types/pages.$handle';
+import {buildSeoMeta} from '~/lib/seo';
 import {redirectIfHandleIsLocalized} from '~/lib/redirect';
 import {Media} from '~/components/Media';
 
 import {SECTIONS_FRAGMENT, Sections} from '~/sections/Sections';
 
 
-export const meta: Route.MetaFunction = ({data}) => {
-  return [{title: `DECLIC | ${data?.page.title ?? ''}`}];
+export const meta: Route.MetaFunction = ({data, location}) => {
+  const page = data?.page;
+  return buildSeoMeta({
+    title: page?.seo?.title || `DECLIC | ${page?.title ?? ''}`,
+    description: page?.seo?.description,
+    pathname: location.pathname,
+  });
 };
 
 export async function loader(args: Route.LoaderArgs) {

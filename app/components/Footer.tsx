@@ -69,7 +69,7 @@ function FooterMenu({
     // - "/fr/other/path" -> "/other/path"
     // - leave non-locale paths unchanged
     const normalized = url.replace(
-      /^\/(?:(?:fr|it|en)(?:-ch)?)(?:\/(.*))?$/i,
+      /^\/(?:(?:fr|it|en|de)(?:-ch)?)(?:\/(.*))?$/i,
       (_match, rest) => (rest ? '/' + rest : '/'),
     );
 

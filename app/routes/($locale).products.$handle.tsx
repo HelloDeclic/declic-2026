@@ -1,5 +1,6 @@
 import {redirect, useLoaderData, Link, Await, useLocation} from 'react-router';
 import type {Route} from './+types/products.$handle';
+import {buildSeoMeta} from '~/lib/seo';
 import {
   getSelectedProductOptions,
   Analytics,
@@ -25,14 +26,14 @@ import {AnimatePresence, motion} from 'framer-motion';
 import {useTranslation} from '~/lib/useTranslation';
 import {getCurrentLocale} from '~/lib/i18n';
 
-export const meta: Route.MetaFunction = ({data}) => {
-  return [
-    {title: `DECLIC | ${data?.product.title ?? ''}`},
-    {
-      rel: 'canonical',
-      href: `/products/${data?.product.handle}`,
-    },
-  ];
+export const meta: Route.MetaFunction = ({data, location}) => {
+  const product = data?.product;
+  return buildSeoMeta({
+    title: product?.seo?.title || `DECLIC | ${product?.title ?? ''}`,
+    description: product?.seo?.description || product?.description,
+    pathname: location.pathname,
+    image: product?.selectedOrFirstAvailableVariant?.image?.url,
+  });
 };
 
 export async function loader(args: Route.LoaderArgs) {

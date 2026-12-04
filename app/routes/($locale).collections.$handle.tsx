@@ -1,13 +1,20 @@
 import {redirect, useLoaderData} from 'react-router';
 import type {Route} from './+types/collections.$handle';
+import {buildSeoMeta} from '~/lib/seo';
 import {getPaginationVariables, Analytics} from '@shopify/hydrogen';
 import {PaginatedResourceSection} from '~/components/PaginatedResourceSection';
 import {redirectIfHandleIsLocalized} from '~/lib/redirect';
 import {ProductItem} from '~/components/ProductItem';
 import type {ProductItemFragment} from 'storefrontapi.generated';
 
-export const meta: Route.MetaFunction = ({data}) => {
-  return [{title: `DECLIC | ${data?.collection.title ?? ''} Collection`}];
+export const meta: Route.MetaFunction = ({data, location}) => {
+  const collection = data?.collection;
+  return buildSeoMeta({
+    title:
+      collection?.seo?.title || `DECLIC | ${collection?.title ?? ''} Collection`,
+    description: collection?.seo?.description || collection?.description,
+    pathname: location.pathname,
+  });
 };
 
 export async function loader(args: Route.LoaderArgs) {
@@ -140,6 +147,10 @@ const COLLECTION_QUERY = `#graphql
       handle
       title
       description
+      seo {
+        title
+        description
+      }
       products(
         first: $first,
         last: $last,
