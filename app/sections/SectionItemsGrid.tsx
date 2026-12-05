@@ -315,7 +315,7 @@ export const SECTION_ITEMS_GRID_FRAGMENT = `#graphql
                 width
                 height
               }
-              media(first: 4) {
+              media(first: 20) {
                 nodes {
                   __typename
                   ... on MediaImage {
@@ -372,7 +372,7 @@ export const SECTION_ITEMS_GRID_FRAGMENT = `#graphql
                 width
                 height
               }
-              media(first: 4) {
+              media(first: 20) {
                 nodes {
                   __typename
                   ... on MediaImage {
@@ -429,7 +429,7 @@ export const SECTION_ITEMS_GRID_FRAGMENT = `#graphql
                 width
                 height
               }
-              media(first: 4) {
+              media(first: 20) {
                 nodes {
                   __typename
                   ... on MediaImage {
