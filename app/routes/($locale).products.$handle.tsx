@@ -63,15 +63,18 @@ async function loadCriticalData({context, params, request}: Route.LoaderArgs) {
     throw new Error('Expected product handle to be defined');
   }
 
-  const [{product}] = await Promise.all([
+  const requestedOptions = getSelectedProductOptions(request);
+  const [{product: queriedProduct}] = await Promise.all([
     storefront.query(PRODUCT_QUERY, {
-      variables: {handle, selectedOptions: getSelectedProductOptions(request)},
+      variables: {handle, selectedOptions: requestedOptions},
     }),
   ]);
 
-  if (!product?.id) {
+  if (!queriedProduct?.id) {
     throw new Response(null, {status: 404});
   }
+
+  const product = completePartialSelection(queriedProduct, requestedOptions);
 
   redirectIfHandleIsLocalized(request, {handle, data: product});
 
@@ -91,6 +94,58 @@ async function loadCriticalData({context, params, request}: Route.LoaderArgs) {
     product,
     recommendations,
   };
+}
+
+/**
+ * Links to a product often carry only the colour (e.g. ?Color=Black).
+ * The Storefront API needs every option to match a variant, otherwise it
+ * falls back to the first available one (white). When the URL gives only
+ * some options, use the first available variant that has those options.
+ */
+function completePartialSelection<
+  P extends {
+    options: Array<{
+      name: string;
+      optionValues: Array<{
+        firstSelectableVariant?: {
+          selectedOptions: Array<{name: string; value: string}>;
+        } | null;
+      }>;
+    }>;
+    selectedOrFirstAvailableVariant?: {
+      selectedOptions: Array<{name: string; value: string}>;
+    } | null;
+  },
+>(product: P, requested: Array<{name: string; value: string}>): P {
+  const optionNames = new Set(
+    product.options.map((o) => o.name.toLowerCase()),
+  );
+  const wanted = requested.filter((o) =>
+    optionNames.has(o.name.toLowerCase()),
+  );
+  if (!wanted.length) return product;
+
+  const matches = (
+    variant?: {selectedOptions: Array<{name: string; value: string}>} | null,
+  ) =>
+    Boolean(variant) &&
+    wanted.every((w) =>
+      variant!.selectedOptions.some(
+        (s) =>
+          s.name.toLowerCase() === w.name.toLowerCase() &&
+          s.value.toLowerCase() === w.value.toLowerCase(),
+      ),
+    );
+
+  if (matches(product.selectedOrFirstAvailableVariant)) return product;
+
+  const candidate = product.options
+    .flatMap((o) => o.optionValues.map((v) => v.firstSelectableVariant))
+    .find((v) => matches(v));
+
+  return candidate
+    ? ({...product, selectedOrFirstAvailableVariant: candidate} as P)
+    : product;
 }
 
 function loadDeferredData({context, params}: Route.LoaderArgs) {
