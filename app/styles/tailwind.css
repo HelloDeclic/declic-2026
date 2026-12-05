@@ -61,6 +61,11 @@
   .section-main {
     @apply w-full grid h-[90vh] md:h-[90vh] grid-cols-6 lg:grid-cols-12 pb-16 gap-4 px-4;
   }
+
+  /* Subheadings inside article pages (pages without sections) */
+  .page-body h2 {
+    @apply font-bold pt-4;
+  }
 }
 
 /* @layer base {
