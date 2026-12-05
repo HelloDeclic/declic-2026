@@ -15,6 +15,53 @@ type CategoryFilter = 'all' | ItemCategory;
 // Add the translation for each new language here (e.g. 'colore' for Italian).
 const COLOR_OPTION_NAMES = new Set(['color', 'couleur', 'colore', 'farbe']);
 
+const BLACK_WORDS = ['black', 'noir', 'nero', 'schwarz'];
+const WHITE_WORDS = ['white', 'blanc', 'bianco', 'weiss', 'weiß'];
+
+type GridImage = {url: string; altText?: string | null} | null | undefined;
+
+/**
+ * Hover photo for a colour tile: the product photos are grouped by colour
+ * (packshot of the colour, then its photos). Take the photos that follow
+ * this colour's packshot, up to the next colour's packshot, and prefer one
+ * whose description names this colour only.
+ */
+function pickHoverImage(
+  images: GridImage[],
+  primary: GridImage,
+  variantImageUrls: Array<string | undefined>,
+  colorValue: string | undefined,
+): GridImage {
+  if (!primary?.url || !colorValue) return null;
+  const urls = images.map((img) => img?.url);
+  const start = urls.indexOf(primary.url);
+  if (start < 0) return null;
+  const otherPackshots = new Set(
+    variantImageUrls.filter((u) => u && u !== primary.url),
+  );
+  const group: GridImage[] = [];
+  for (let i = start + 1; i < images.length; i++) {
+    if (otherPackshots.has(images[i]?.url)) break;
+    group.push(images[i]);
+  }
+  if (!group.length) return null;
+
+  const value = colorValue.toLowerCase();
+  const own = BLACK_WORDS.includes(value)
+    ? BLACK_WORDS
+    : WHITE_WORDS.includes(value)
+      ? WHITE_WORDS
+      : [value];
+  const other = own === BLACK_WORDS ? WHITE_WORDS : own === WHITE_WORDS ? BLACK_WORDS : [];
+  const words = (img: GridImage) =>
+    (img?.altText ?? '').toLowerCase().split(/[^a-zà-ÿß]+/);
+  const onlyOwn = group.find((img) => {
+    const w = words(img);
+    return own.some((o) => w.includes(o)) && !other.some((o) => w.includes(o));
+  });
+  return onlyOwn ?? group[0];
+}
+
 export function SectionItemsGrid(props: SectionItemsGridFragment) {
   const section = parseSection<SectionItemsGridFragment, {}>(props);
   const {t} = useTranslation();
@@ -155,8 +202,15 @@ export function SectionItemsGrid(props: SectionItemsGridFragment) {
                 )
                 .map((node) => node.image);
 
-              let hoverImage = null;
-              if (allImages.length > 1) {
+              let hoverImage = pickHoverImage(
+                allImages,
+                primaryImage,
+                (product.variants?.nodes ?? []).map((v) => v.image?.url),
+                variant?.selectedOptions?.find((opt) =>
+                  COLOR_OPTION_NAMES.has(opt?.name?.toLowerCase() ?? ''),
+                )?.value,
+              );
+              if (!hoverImage && allImages.length > 1) {
                 const isFirstSameAsPrimary =
                   allImages[0]?.url === primaryImage?.url;
                 hoverImage = isFirstSameAsPrimary ? allImages[1] : allImages[3];
