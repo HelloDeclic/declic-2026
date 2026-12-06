@@ -148,6 +148,56 @@ export function organizationJsonLd(logoUrl?: string | null) {
 }
 
 /** schema.org data for a product page (price, availability, brand). */
+// Shipping and returns, as stated in the shop's shipping policy:
+// free delivery in Switzerland, EUR 20 to the EU and the UK,
+// 3 to 8 business days; returns within 14 days.
+const EU_UK = [
+  'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR',
+  'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK',
+  'SI', 'ES', 'SE', 'GB',
+];
+
+const DELIVERY_TIME = {
+  '@type': 'ShippingDeliveryTime',
+  handlingTime: {'@type': 'QuantitativeValue', minValue: 0, maxValue: 0, unitCode: 'DAY'},
+  transitTime: {'@type': 'QuantitativeValue', minValue: 3, maxValue: 8, unitCode: 'DAY'},
+};
+
+const SHIPPING_DETAILS = [
+  {
+    '@type': 'OfferShippingDetails',
+    shippingRate: {'@type': 'MonetaryAmount', value: 0, currency: 'CHF'},
+    shippingDestination: {'@type': 'DefinedRegion', addressCountry: 'CH'},
+    deliveryTime: DELIVERY_TIME,
+  },
+  {
+    '@type': 'OfferShippingDetails',
+    shippingRate: {'@type': 'MonetaryAmount', value: 20, currency: 'EUR'},
+    shippingDestination: EU_UK.map((c) => ({
+      '@type': 'DefinedRegion',
+      addressCountry: c,
+    })),
+    deliveryTime: DELIVERY_TIME,
+  },
+];
+
+function returnPolicy(countries: string[], free: boolean) {
+  return {
+    '@type': 'MerchantReturnPolicy',
+    applicableCountry: countries,
+    returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+    merchantReturnDays: 14,
+    returnMethod: 'https://schema.org/ReturnByMail',
+    returnFees: free
+      ? 'https://schema.org/FreeReturn'
+      : 'https://schema.org/ReturnFeesCustomerResponsibility',
+  };
+}
+
+function returnPolicies(freeInSwitzerland: boolean) {
+  return [returnPolicy(['CH'], freeInSwitzerland), returnPolicy(EU_UK, false)];
+}
+
 export function productJsonLd({
   name,
   description,
@@ -157,6 +207,7 @@ export function productJsonLd({
   price,
   currency,
   available,
+  freeReturns = false,
 }: {
   name: string;
   description?: string | null;
@@ -166,6 +217,8 @@ export function productJsonLd({
   price?: string | null;
   currency?: string | null;
   available?: boolean | null;
+  /** True when returns are free in Switzerland (e.g. the discovery kit). */
+  freeReturns?: boolean;
 }) {
   return {
     '@context': 'https://schema.org',
@@ -186,6 +239,8 @@ export function productJsonLd({
             availability: available
               ? 'https://schema.org/InStock'
               : 'https://schema.org/OutOfStock',
+            shippingDetails: SHIPPING_DETAILS,
+            hasMerchantReturnPolicy: returnPolicies(freeReturns),
           },
         }
       : {}),

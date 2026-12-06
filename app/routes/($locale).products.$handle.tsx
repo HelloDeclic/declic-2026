@@ -44,6 +44,7 @@ export const meta: Route.MetaFunction = ({data, location}) => {
           price: variant?.price?.amount,
           currency: variant?.price?.currencyCode,
           available: variant?.availableForSale,
+          freeReturns: product.handle === 'premier-declic',
         })
       : undefined,
   });
