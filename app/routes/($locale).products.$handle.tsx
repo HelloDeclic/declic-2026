@@ -64,7 +64,11 @@ async function loadCriticalData({context, params, request}: Route.LoaderArgs) {
     throw new Error('Expected product handle to be defined');
   }
 
-  const requestedOptions = getSelectedProductOptions(request);
+  const requestedOptions = await optionsFromVariantParam(
+    storefront,
+    request,
+    getSelectedProductOptions(request),
+  );
   const [{product: queriedProduct}] = await Promise.all([
     storefront.query(PRODUCT_QUERY, {
       variables: {handle, selectedOptions: requestedOptions},
@@ -149,6 +153,43 @@ function completePartialSelection<
     ? ({...product, selectedOrFirstAvailableVariant: candidate} as P)
     : product;
 }
+
+/**
+ * Google Shopping (and Shopify) link to a precise variant with
+ * ?variant=<id>. Turn it into its options (colour, size) so the page opens
+ * on that variant instead of the first one.
+ */
+async function optionsFromVariantParam(
+  storefront: Route.LoaderArgs['context']['storefront'],
+  request: Request,
+  options: Array<{name: string; value: string}>,
+) {
+  const variantId = new URL(request.url).searchParams.get('variant');
+  if (!variantId || !/^\d+$/.test(variantId)) return options;
+  const {node} = await storefront.query(VARIANT_OPTIONS_QUERY, {
+    variables: {id: `gid://shopify/ProductVariant/${variantId}`},
+  });
+  const selected = (node as {selectedOptions?: Array<{name: string; value: string}>} | null)
+    ?.selectedOptions;
+  return selected?.length ? selected : options;
+}
+
+const VARIANT_OPTIONS_QUERY = `#graphql
+  query VariantOptions(
+    $id: ID!
+    $country: CountryCode
+    $language: LanguageCode
+  ) @inContext(country: $country, language: $language) {
+    node(id: $id) {
+      ... on ProductVariant {
+        selectedOptions {
+          name
+          value
+        }
+      }
+    }
+  }
+` as const;
 
 const BLACK_VALUES = new Set(['black', 'noir', 'nero', 'schwarz']);
 
