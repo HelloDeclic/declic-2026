@@ -72,6 +72,7 @@ async function loadCriticalData({context, params, request}: Route.LoaderArgs) {
   ]);
 
   if (!queriedProduct?.id) {
+    await redirectOldBlackProduct(storefront, handle, request);
     throw new Response(null, {status: 404});
   }
 
@@ -148,6 +149,57 @@ function completePartialSelection<
     ? ({...product, selectedOrFirstAvailableVariant: candidate} as P)
     : product;
 }
+
+const BLACK_VALUES = new Set(['black', 'noir', 'nero', 'schwarz']);
+
+/**
+ * The black pieces used to be separate products ending in "-bk" (now
+ * unpublished). Old links to them go to the current product ("-wh") with
+ * black selected.
+ */
+async function redirectOldBlackProduct(
+  storefront: Route.LoaderArgs['context']['storefront'],
+  handle: string | undefined,
+  request: Request,
+) {
+  if (!handle || !handle.endsWith('-bk')) return;
+  const newHandle = handle.replace(/-bk$/, '-wh');
+  const {product} = await storefront.query(OLD_BLACK_PRODUCT_QUERY, {
+    variables: {handle: newHandle},
+  });
+  if (!product?.id) return;
+
+  const colorOption = product.options.find((option) =>
+    option.optionValues.some((v) => BLACK_VALUES.has(v.name.toLowerCase())),
+  );
+  const black = colorOption?.optionValues.find((v) =>
+    BLACK_VALUES.has(v.name.toLowerCase()),
+  );
+  const prefix = new URL(request.url).pathname.split('/products/')[0];
+  const query =
+    colorOption && black
+      ? `?${encodeURIComponent(colorOption.name)}=${encodeURIComponent(black.name)}`
+      : '';
+  throw redirect(`${prefix}/products/${newHandle}${query}`, 301);
+}
+
+const OLD_BLACK_PRODUCT_QUERY = `#graphql
+  query OldBlackProduct(
+    $handle: String!
+    $country: CountryCode
+    $language: LanguageCode
+  ) @inContext(country: $country, language: $language) {
+    product(handle: $handle) {
+      id
+      options {
+        name
+        optionValues {
+          name
+        }
+      }
+    }
+  }
+` as const;
 
 function loadDeferredData({context, params}: Route.LoaderArgs) {
   return {};
