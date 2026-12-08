@@ -4,9 +4,17 @@ import {getPaginationVariables, Image, Money} from '@shopify/hydrogen';
 import {PaginatedResourceSection} from '~/components/PaginatedResourceSection';
 import {ProductItem} from '~/components/ProductItem';
 import type {CollectionItemFragment} from 'storefrontapi.generated';
+import {buildSeoMeta} from '~/lib/seo';
 
-export const meta: Route.MetaFunction = () => {
-  return [{title: `DECLIC | Products`}];
+export const meta: Route.MetaFunction = ({location}) => {
+  // Canonical without the pagination parameters, so Google treats
+  // ?direction=...&cursor=... pages as versions of this one.
+  return buildSeoMeta({
+    title: 'DECLIC | All products',
+    description:
+      'All DECLIC modular pieces: tops, sleeves and bottoms that connect to create more than 200 outfits. Swiss design, made in Portugal in TENCEL™.',
+    pathname: location.pathname,
+  });
 };
 
 export async function loader(args: Route.LoaderArgs) {
