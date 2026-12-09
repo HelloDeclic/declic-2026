@@ -90,7 +90,11 @@ export function ProductForm({
             {formattedTotalPrice}{' '}
             {selectedVariant?.price.currencyCode === 'CHF'
               ? 'chf.'
-              : selectedVariant?.price.currencyCode}
+              : selectedVariant?.price.currencyCode === 'EUR'
+                ? '€'
+                : selectedVariant?.price.currencyCode === 'GBP'
+                  ? '£'
+                  : selectedVariant?.price.currencyCode}
           </div>
         </div>
 

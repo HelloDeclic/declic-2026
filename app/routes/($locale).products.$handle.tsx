@@ -67,7 +67,9 @@ async function loadCriticalData({context, params, request}: Route.LoaderArgs) {
   const requestedOptions = await optionsFromVariantParam(
     storefront,
     request,
-    getSelectedProductOptions(request),
+    getSelectedProductOptions(request).filter(
+      (o) => !NON_OPTION_PARAMS.test(o.name),
+    ),
   );
   const [{product: queriedProduct}] = await Promise.all([
     storefront.query(PRODUCT_QUERY, {
@@ -159,6 +161,11 @@ function completePartialSelection<
  * ?variant=<id>. Turn it into its options (colour, size) so the page opens
  * on that variant instead of the first one.
  */
+// URL parameters that are never product options (Google Shopping, ads,
+// tracking). They must not be sent to Shopify as colour or size.
+const NON_OPTION_PARAMS =
+  /^(country|currency|variant|gclid|gbraid|wbraid|srsltid|fbclid|_pos|_sid|_ss|utm_.*)$/i;
+
 async function optionsFromVariantParam(
   storefront: Route.LoaderArgs['context']['storefront'],
   request: Request,

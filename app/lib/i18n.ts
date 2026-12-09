@@ -33,7 +33,61 @@ export function getCurrentLocale(pathname: string): LocaleEntry {
   return matched ?? SUPPORTED_LOCALES.find((l) => l.pathPrefix === '')!;
 }
 
-export function getLocaleFromRequest(request: Request): I18nLocale {
+// Countries that have their own Shopify market (and price list).
+// Any other visitor sees Swiss prices in CHF, exactly as before.
+export const SHOP_COUNTRIES = new Set([
+  'CH', 'LI', 'AT', 'BE', 'DE', 'DK', 'ES', 'FI', 'FR', 'GB', 'IE', 'IT',
+  'LU', 'NL', 'PL', 'PT', 'SE',
+]);
+
+const COUNTRY_SESSION_KEY = 'country';
+
+type CountrySession = {
+  get: (key: string) => unknown;
+  set: (key: string, value: string) => void;
+};
+
+/**
+ * Picks the country used for prices and currency.
+ * 1. ?country=XX in the URL (Google Shopping links carry it), remembered
+ *    in the session so the next pages keep the same currency.
+ * 2. The country remembered in the session.
+ * 3. The visitor's country given by Oxygen (oxygen-buyer-country header).
+ * 4. Switzerland.
+ */
+export function getCountryFromRequest(
+  request: Request,
+  session?: CountrySession,
+): I18nLocale['country'] {
+  const fromParam = new URL(request.url).searchParams
+    .get('country')
+    ?.toUpperCase();
+  if (fromParam && SHOP_COUNTRIES.has(fromParam)) {
+    if (session && session.get(COUNTRY_SESSION_KEY) !== fromParam) {
+      session.set(COUNTRY_SESSION_KEY, fromParam);
+    }
+    return fromParam as I18nLocale['country'];
+  }
+
+  const fromSession = session?.get(COUNTRY_SESSION_KEY);
+  if (typeof fromSession === 'string' && SHOP_COUNTRIES.has(fromSession)) {
+    return fromSession as I18nLocale['country'];
+  }
+
+  const fromHeader = request.headers
+    .get('oxygen-buyer-country')
+    ?.toUpperCase();
+  if (fromHeader && SHOP_COUNTRIES.has(fromHeader)) {
+    return fromHeader as I18nLocale['country'];
+  }
+
+  return 'CH';
+}
+
+export function getLocaleFromRequest(
+  request: Request,
+  session?: CountrySession,
+): I18nLocale {
   const url = new URL(request.url);
   const firstPathPart = url.pathname.split('/')[1]?.toUpperCase() ?? '';
 
@@ -46,6 +100,10 @@ export function getLocaleFromRequest(request: Request): I18nLocale {
     pathPrefix = '/' + firstPathPart;
     [language, country] = firstPathPart.split('-') as I18nFromUrl;
   }
+
+  // The URL folder (/FR-CH…) only sets the language. Prices follow the
+  // visitor's country, so a visitor in Germany sees euros on /FR-CH too.
+  country = getCountryFromRequest(request, session);
 
   return {language, country, pathPrefix};
 }
