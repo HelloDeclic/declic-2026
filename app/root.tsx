@@ -181,8 +181,23 @@ function loadDeferredData({context}: Route.LoaderArgs) {
       } satisfies FooterMenus;
     });
 
+  // Keep the cart in the visitor's currency: a cart started in another
+  // country (e.g. euros) is moved to the current country (e.g. CHF).
+  const cartInVisitorCountry = cart.get().then(async (current) => {
+    const cartCountry = current?.buyerIdentity?.countryCode;
+    if (!current?.id || !cartCountry || cartCountry === country) {
+      return current;
+    }
+    try {
+      await cart.updateBuyerIdentity({countryCode: country});
+      return (await cart.get()) ?? current;
+    } catch {
+      return current;
+    }
+  });
+
   return {
-    cart: cart.get(),
+    cart: cartInVisitorCountry,
     isLoggedIn: customerAccount.isLoggedIn(),
     footer,
   };
