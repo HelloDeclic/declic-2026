@@ -10,6 +10,7 @@ export const SITE_URL = 'https://declicworld.com';
 export const BRAND_PROFILES = [
   'https://www.instagram.com/declic.world/',
   'https://www.linkedin.com/company/declicworld',
+  'https://www.wikidata.org/wiki/Q142449442',
 ];
 
 /** Maximum length search engines usually display for a meta description. */
