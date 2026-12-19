@@ -19,24 +19,24 @@ const DESCRIPTION_MAX_LENGTH = 160;
 /** Default home page title and description, per language. */
 const HOME_SEO: Record<string, {title: string; description: string}> = {
   EN: {
-    title: 'DECLIC | Swiss Modular Sustainable Fashion',
+    title: 'DECLIC | Sustainable Swiss Fashion, Modular by Design',
     description:
-      'Swiss modular fashion brand: 9 pieces that connect to create over 200 looks. Designed for longevity in TENCEL™, OEKO-TEX® certified, made in Portugal.',
+      'Swiss sustainable and modular fashion brand. 9 pieces that connect to create over 200 looks, in TENCEL™, OEKO-TEX® certified and made in Portugal.',
   },
   DE: {
-    title: 'DECLIC | Modulare nachhaltige Mode aus der Schweiz',
+    title: 'DECLIC | Nachhaltige Mode aus der Schweiz, modular gedacht',
     description:
-      'Modulare Mode aus der Schweiz: 9 Teile, die sich zu über 200 Looks verbinden. Langlebig, aus TENCEL™, OEKO-TEX® zertifiziert, hergestellt in Portugal.',
+      'Nachhaltige und modulare Mode aus der Schweiz. 9 Teile, die sich zu über 200 Looks verbinden, aus TENCEL™, OEKO-TEX® zertifiziert und in Portugal hergestellt.',
   },
   FR: {
-    title: 'DECLIC | Mode modulable et durable suisse',
+    title: 'DECLIC | Mode durable suisse, modulable et modulaire',
     description:
-      'Marque suisse de mode modulable : 9 pièces qui se connectent pour créer plus de 200 looks. Conçues pour durer en TENCEL™, certifiées OEKO-TEX®, fabriquées au Portugal.',
+      'Marque suisse de mode durable et modulable. 9 pièces qui se connectent pour créer plus de 200 looks, en TENCEL™, certifiées OEKO-TEX® et fabriquées au Portugal.',
   },
   IT: {
-    title: 'DECLIC | Moda modulare e sostenibile svizzera',
+    title: 'DECLIC | Moda sostenibile svizzera e modulare',
     description:
-      'Marchio svizzero di moda modulare: 9 capi che si collegano per creare oltre 200 look. Pensati per durare, in TENCEL™, certificati OEKO-TEX®, prodotti in Portogallo.',
+      'Marchio svizzero di moda sostenibile e modulare. 9 capi che si collegano per creare oltre 200 look, in TENCEL™, certificati OEKO-TEX® e prodotti in Portogallo.',
   },
 };
 
