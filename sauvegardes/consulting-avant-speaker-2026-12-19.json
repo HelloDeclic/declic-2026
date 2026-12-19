@@ -1,0 +1,96 @@
+{
+ "data": {
+  "metaobject": {
+   "id": "gid://shopify/Metaobject/1751702208861",
+   "type": "pages_other",
+   "fields": [
+    {
+     "key": "title",
+     "value": "CSR and Sustainability Consulting"
+    },
+    {
+     "key": "first_column_text",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Every sustainable journey begins with awareness, then comes to life through exchange, dialogue and collective effort.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"This service is led by the founder of DECLIC, a CSR consultant and sustainability expert. She has supported houses such as TAG Heuer, Fendi, Gucci and Burberry in their CSR approach. To discover her background, read \"},{\"type\":\"link\",\"url\":\"/pages/elena-picci-founder-declic\",\"children\":[{\"type\":\"text\",\"value\":\"Who Is Behind DECLIC?\"}]}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"We support fashion, luxury, watchmaking and jewellery brands, as well as SMEs and independents who want to put sustainability at the heart of their practices.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Based in Lausanne, she works across French-speaking Switzerland and the whole of Switzerland, in French, Italian and English.\"}]}]}"
+    },
+    {
+     "key": "second_column_text",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Our approach is tailored, practical and deeply human.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Our areas of expertise\",\"bold\":true}]},{\"type\":\"list\",\"listType\":\"unordered\",\"children\":[{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"CSR strategy and materiality assessment\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Carbon footprint and product life cycle assessment\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Product eco-design\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Support with EcoVadis certification\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"RJC, FSC and other social and environmental certifications\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"CSR and sustainability report writing\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Socio-environmental audits and responsible supply chains\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Sustainability and CSR training and talks\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Organisation of responsible events\"}]}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Have a project? Write to us at \"},{\"type\":\"link\",\"url\":\"mailto:hello@declicworld.com\",\"children\":[{\"type\":\"text\",\"value\":\"hello@declicworld.com\"}]},{\"type\":\"text\",\"value\":\", and let's create something meaningful together.\"}]}]}"
+    },
+    {
+     "key": "media",
+     "value": "gid://shopify/Metaobject/1755334213981"
+    }
+   ]
+  },
+  "translatableResource": {
+   "translatableContent": [
+    {
+     "key": "title",
+     "digest": "15611dbe7b6a676ffdc1287ce5241acc652525bf2f207b92b6366ce3259cf2ca",
+     "locale": "en"
+    },
+    {
+     "key": "first_column_text",
+     "digest": "e82202c54b7c91a5270e6de3e7461fecca1ba959bb0073bea61f5e66fdc8f6b5",
+     "locale": "en"
+    },
+    {
+     "key": "second_column_text",
+     "digest": "7406d256ed260f32939b8672d8b1a0d011bbf15c11a53c40701f6a0022dbc6c5",
+     "locale": "en"
+    }
+   ],
+   "fr": [
+    {
+     "key": "title",
+     "value": "Conseil RSE et développement durable",
+     "outdated": false
+    },
+    {
+     "key": "first_column_text",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Tout parcours durable commence par une prise de conscience, puis se concrétise par l'échange, le dialogue et l'effort collectif.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ce service est porté par la fondatrice de DECLIC, consultante RSE et experte en développement durable. Elle a accompagné des maisons comme TAG Heuer, Fendi, Gucci et Burberry dans leur démarche RSE. Pour découvrir son parcours, lisez \"},{\"type\":\"link\",\"url\":\"/pages/elena-picci-founder-declic\",\"children\":[{\"type\":\"text\",\"value\":\"Qui est derrière DECLIC ?\"}]}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Nous accompagnons les marques de mode, de luxe, d'horlogerie et de joaillerie, ainsi que les PME et les indépendants qui veulent placer la durabilité au cœur de leurs pratiques.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Basée à Lausanne, elle intervient en Suisse romande et dans toute la Suisse, en français, en italien et en anglais.\"}]}]}",
+     "outdated": false
+    },
+    {
+     "key": "second_column_text",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Notre approche est sur mesure, concrète et profondément humaine.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Nos domaines d'expertise\",\"bold\":true}]},{\"type\":\"list\",\"listType\":\"unordered\",\"children\":[{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Stratégie RSE et analyse de matérialité\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Bilan carbone et analyse de cycle de vie des produits\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Écoconception de produits\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Accompagnement à la certification EcoVadis\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Certifications RJC, FSC et autres labels sociaux et environnementaux\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Rédaction de rapports RSE et de durabilité\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Audits socio-environnementaux et chaîne d'approvisionnement responsable\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Formations et conférences en durabilité et RSE\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Organisation d'événements responsables\"}]}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Vous avez un projet ? Écrivez-nous à \"},{\"type\":\"link\",\"url\":\"mailto:hello@declicworld.com\",\"children\":[{\"type\":\"text\",\"value\":\"hello@declicworld.com\"}]},{\"type\":\"text\",\"value\":\", et créons ensemble quelque chose de significatif.\"}]}]}",
+     "outdated": false
+    }
+   ],
+   "de": [
+    {
+     "key": "title",
+     "value": "CSR und Nachhaltigkeitsberatung",
+     "outdated": false
+    },
+    {
+     "key": "first_column_text",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Jeder nachhaltige Weg beginnt mit Bewusstsein und wird durch Austausch, Dialog und gemeinsames Engagement verwirklicht.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Dieses Angebot wird von der Gründerin von DECLIC getragen, CSR Beraterin und Expertin für Nachhaltigkeit. Sie hat Häuser wie TAG Heuer, Fendi, Gucci und Burberry bei ihren CSR Vorhaben begleitet. Mehr über ihren Werdegang erfährst du in \"},{\"type\":\"link\",\"url\":\"/pages/elena-picci-founder-declic\",\"children\":[{\"type\":\"text\",\"value\":\"Wer steht hinter DECLIC?\"}]}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Wir begleiten Marken aus Mode, Luxus, Uhren und Schmuck sowie KMU und Selbstständige, die Nachhaltigkeit ins Zentrum ihrer Praxis stellen möchten.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Von Lausanne aus ist sie in der Westschweiz und in der ganzen Schweiz tätig, auf Französisch, Italienisch und Englisch.\"}]}]}",
+     "outdated": false
+    },
+    {
+     "key": "second_column_text",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Unser Ansatz ist massgeschneidert, konkret und zutiefst menschlich.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Unsere Fachgebiete\",\"bold\":true}]},{\"type\":\"list\",\"listType\":\"unordered\",\"children\":[{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"CSR Strategie und Wesentlichkeitsanalyse\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"CO2 Bilanz und Ökobilanz von Produkten\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Ökodesign von Produkten\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Begleitung bei der EcoVadis Zertifizierung\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"RJC, FSC und weitere soziale und ökologische Zertifizierungen\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Verfassen von CSR und Nachhaltigkeitsberichten\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Sozial und Umweltaudits und verantwortungsvolle Lieferkette\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Schulungen und Vorträge zu Nachhaltigkeit und CSR\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Organisation verantwortungsvoller Events\"}]}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Hast du ein Projekt? Schreib uns an \"},{\"type\":\"link\",\"url\":\"mailto:hello@declicworld.com\",\"children\":[{\"type\":\"text\",\"value\":\"hello@declicworld.com\"}]},{\"type\":\"text\",\"value\":\", und lass uns gemeinsam etwas Sinnvolles schaffen.\"}]}]}",
+     "outdated": false
+    }
+   ],
+   "it": [
+    {
+     "key": "title",
+     "value": "Consulenza CSR e sostenibilità",
+     "outdated": false
+    },
+    {
+     "key": "first_column_text",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Ogni percorso sostenibile inizia con la consapevolezza, poi si realizza attraverso lo scambio, il dialogo e l'impegno collettivo.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Questo servizio è guidato dalla fondatrice di DECLIC, consulente CSR ed esperta di sostenibilità. Ha accompagnato maison come TAG Heuer, Fendi, Gucci e Burberry nel loro percorso CSR. Per scoprire il suo percorso, leggi \"},{\"type\":\"link\",\"url\":\"/pages/elena-picci-founder-declic\",\"children\":[{\"type\":\"text\",\"value\":\"Chi c'è dietro DECLIC?\"}]}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Accompagniamo brand di moda, lusso, orologeria e gioielleria, oltre a PMI e indipendenti che vogliono mettere la sostenibilità al centro delle proprie pratiche.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Con base a Losanna, interviene nella Svizzera romanda e in tutta la Svizzera, in francese, italiano e inglese.\"}]}]}",
+     "outdated": false
+    },
+    {
+     "key": "second_column_text",
+     "value": "{\"type\":\"root\",\"children\":[{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Il nostro approccio è su misura, concreto e profondamente umano.\"}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Le nostre aree di competenza\",\"bold\":true}]},{\"type\":\"list\",\"listType\":\"unordered\",\"children\":[{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Strategia CSR e analisi di materialità\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Impronta di carbonio e analisi del ciclo di vita dei prodotti\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Eco-design di prodotto\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Accompagnamento alla certificazione EcoVadis\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Certificazioni RJC, FSC e altri label sociali e ambientali\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Redazione di report CSR e di sostenibilità\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Audit socio-ambientali e filiera responsabile\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Formazione e conferenze su sostenibilità e CSR\"}]},{\"type\":\"list-item\",\"children\":[{\"type\":\"text\",\"value\":\"Organizzazione di eventi responsabili\"}]}]},{\"type\":\"paragraph\",\"children\":[{\"type\":\"text\",\"value\":\"Hai un progetto? Scrivici a \"},{\"type\":\"link\",\"url\":\"mailto:hello@declicworld.com\",\"children\":[{\"type\":\"text\",\"value\":\"hello@declicworld.com\"}]},{\"type\":\"text\",\"value\":\", e creiamo insieme qualcosa di significativo.\"}]}]}",
+     "outdated": false
+    }
+   ]
+  }
+ }
+}
