@@ -1,0 +1,605 @@
+{
+ "data": {
+  "pages": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Page/703535219037",
+     "handle": "contact",
+     "body": "",
+     "fr": [],
+     "de": [
+      {
+       "key": "title",
+       "value": "Kontakt"
+      }
+     ],
+     "it": [
+      {
+       "key": "title",
+       "value": "Contatto"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/Page/704809861469",
+     "handle": "pages-declic-world",
+     "body": "<p><strong>DECLIC</strong> is a modular wardrobe system reinventing sustainable fashion.<br></p>\n<p>Nine core pieces designed to create more than two hundred combinations.</p>\n<p>Each element connects with a nickel-free clicks, allowing you to transform tops, sleeves and skirts.</p>\n<p>All <strong>DECLIC</strong> garments are made in Portugal using TENCEL™, an environmentally friendly fabric produced from responsibly sourced cellulose. TENCEL™ is not only considered one of the most sustainable fabrics, but it is also soft, breathable and naturally biodegradable. </p>\n<p>Every <strong>DECLIC</strong> product is OEKO-TEX® certified, which means that the finished garment is free of harmful substances. This guarantees safety for the skin and a lower impact on the environment.</p>\n<p>Do more with less.</p>",
+     "fr": [
+      {
+       "key": "title",
+       "value": "DECLIC"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>DECLIC</strong> est un système de garde-robe modulaire qui réinvente la mode durable.<br></p>\n<p>Neuf pièces essentielles conçues pour créer plus de deux cents combinaisons.</p>\n<p>Chaque élément se connecte avec des clips sans nickel, vous permettant de transformer les hauts, les manches et les jupes.</p>\n<p>Tous les vêtements <strong>DECLIC</strong> sont fabriqués au Portugal à partir de TENCEL™, un tissu respectueux de l'environnement produit à partir de cellulose issue de sources responsables. Le TENCEL™ est non seulement considéré comme l'un des tissus les plus durables, mais il est également doux, respirant et naturellement biodégradable.</p>\n<p>Chaque produit <strong>DECLIC</strong> est certifié OEKO-TEX®, ce qui signifie que le vêtement fini est exempt de substances nocives. Cela garantit la sécurité pour la peau et un impact moindre sur l'environnement.</p>\n<p>Faites plus avec moins.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "À propos de DECLIC | Système de garde-robe modulaire"
+      },
+      {
+       "key": "meta_description",
+       "value": "Découvrez DECLIC, le système de dressing modulaire fabriqué au Portugal avec un tissu durable"
+      }
+     ],
+     "de": [
+      {
+       "key": "title",
+       "value": "DECLIC"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>DECLIC</strong> ist ein modulares Garderobensystem, das nachhaltige Mode neu erfindet.</p>\n<p>Neun Basisteile, entworfen für mehr als zweihundert Kombinationen.</p>\n<p>Jedes Element lässt sich mit nickelfreien Druckknöpfen verbinden. So verwandeln sich Tops, Ärmel und Röcke immer wieder neu.</p>\n<p>Alle <strong>DECLIC</strong> Kleidungsstücke werden in Portugal aus TENCEL™ hergestellt, einem umweltfreundlichen Stoff aus verantwortungsvoll gewonnener Zellulose. TENCEL™ gilt nicht nur als einer der nachhaltigsten Stoffe, er ist auch weich, atmungsaktiv und auf natürliche Weise biologisch abbaubar.</p>\n<p>Jedes <strong>DECLIC</strong> Produkt ist OEKO-TEX® zertifiziert. Das fertige Kleidungsstück ist frei von Schadstoffen. Das bedeutet Sicherheit für die Haut und eine geringere Belastung für die Umwelt.</p>\n<p>Do more with less.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Über DECLIC | Modulares Garderobensystem"
+      },
+      {
+       "key": "meta_description",
+       "value": "Entdecke DECLIC, das modulare Garderobensystem aus nachhaltigem Stoff, hergestellt in Portugal."
+      }
+     ],
+     "it": [
+      {
+       "key": "title",
+       "value": "Di"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>DECLIC</strong> è un sistema di guardaroba modulare che reinventa la moda sostenibile.<br></p>\n<p>Nove capi essenziali pensati per creare più di duecento combinazioni.</p>\n<p>Ogni elemento si collega con un \"click\" senza nickel, permettendoti di trasformare top, maniche e gonne.</p>\n<p>Tutti i capi <strong>DECLIC</strong> sono prodotti in Portogallo utilizzando TENCEL™, un tessuto ecologico ricavato da cellulosa proveniente da fonti responsabili. TENCEL™ non è solo considerato uno dei tessuti più sostenibili, ma è anche morbido, traspirante e naturalmente biodegradabile. </p>\n<p>Ogni prodotto <strong>DECLIC</strong> è certificato OEKO-TEX®, il che significa che il capo finito è privo di sostanze nocive. Questo garantisce sicurezza per la pelle e un minore impatto sull'ambiente.</p>\n<p>Fai di più con meno.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "A proposito di DECLIC | Sistema di Armadi Modulari"
+      },
+      {
+       "key": "meta_description",
+       "value": "Scopri DECLIC il sistema di armadi modulari fabbricato in Portogallo con tessuti sostenibili"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/Page/705389691229",
+     "handle": "modular-wardrobe-sustainable-fashion",
+     "body": "<p><strong>Modular design is not new</strong></p>\n<p>Modular clothing is often presented as an innovation, yet it is rooted in history. As early as the Middle Ages, garments were designed with detachable elements, especially sleeves, allowing wearers to transform the same outfit according to occasion or status. This practice even gave rise to the French expression “C’est une autre paire de manches”, literally referring to changing sleeves. Modularity has long been a practical design solution. Today, it is re-emerging as a response to modern challenges.</p>\n<p><strong>Why modular wardrobes make sense today</strong></p>\n<p>A modular wardrobe allows more looks from fewer garments. By designing pieces that connect and adapt, one system can replace multiple outfits. This approach reduces the need to constantly buy new clothes while extending the life of each piece. Fewer items, worn in more ways, over a longer time. In a context of overproduction and underuse, modularity offers a logical answer, doing more with less, by design.</p>\n<p><strong>Modularity does not automatically mean sustainability</strong></p>\n<p>However, modularity alone is not enough. A modular garment is not sustainable by default. Other essential criteria must be considered, such as where and how the clothing is produced, working conditions, choice of materials, traceability, certifications, durability, end of life, and packaging. Without these elements, modularity risks becoming a design feature rather than a responsible solution.</p>\n<p><strong>Sustainability must be designed from the start</strong></p>\n<p>A truly sustainable wardrobe cannot be fixed after creation by simply replacing one material with a more “eco” alternative. Sustainability must be integrated from the very beginning of the design process. When modularity is combined with responsible production, thoughtful material choices, and long-term use in mind, it becomes a powerful tool. In that sense, modular wardrobes are not just a trend, they are an example of how sustainability should be embedded in fashion by design, not added afterwards.</p>",
+     "fr": [
+      {
+       "key": "title",
+       "value": "La garde-robe modulaire est-elle l'avenir de la mode durable ?"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>Le design modulaire n'est pas une nouveauté</strong></p>\n<p>Les vêtements modulaires sont souvent présentés comme une innovation, et pourtant, leurs racines sont historiques. Dès le Moyen Âge, les vêtements étaient conçus avec des éléments détachables, en particulier les manches, permettant aux porteurs de transformer la même tenue en fonction de l'occasion ou du statut. Cette pratique a même donné naissance à l'expression française « C'est une autre paire de manches », faisant littéralement référence au changement de manches. La modularité a longtemps été une solution de conception pratique. Aujourd'hui, elle réapparaît en réponse aux défis modernes.</p>\n<p><strong>Pourquoi les garde-robes modulaires sont pertinentes aujourd'hui</strong></p>\n<p>Une garde-robe modulaire permet de créer plus de looks avec moins de vêtements. En concevant des pièces qui se connectent et s'adaptent, un seul système peut remplacer plusieurs tenues. Cette approche réduit le besoin d'acheter constamment de nouveaux vêtements tout en prolongeant la durée de vie de chaque pièce. Moins d'articles, portés de plus de façons, sur une plus longue période. Dans un contexte de surproduction et de sous-utilisation, la modularité offre une réponse logique, faire plus avec moins, par le design.</p>\n<p><strong>La modularité ne signifie pas automatiquement la durabilité</strong></p>\n<p>Cependant, la modularité seule ne suffit pas. Un vêtement modulaire n'est pas durable par défaut. D'autres critères essentiels doivent être pris en compte, par exemple où et comment le vêtement est produit, les conditions de travail, le choix des matériaux, la traçabilité, les certifications, la durabilité, la fin de vie et l'emballage. Sans ces éléments, la modularité risque de devenir une caractéristique de design plutôt qu'une solution responsable.</p>\n<p><strong>La durabilité doit être conçue dès le départ</strong></p>\n<p>Une garde-robe véritablement durable ne peut pas être corrigée après sa création en remplaçant simplement un matériau par une alternative plus « éco ». La durabilité doit être intégrée dès le début du processus de conception. Lorsque la modularité est combinée à une production responsable, à des choix de matériaux réfléchis et à une utilisation à long terme, elle devient un outil puissant. En ce sens, les garde-robes modulaires ne sont pas seulement une tendance, elles sont un exemple de la manière dont la durabilité devrait être intégrée à la mode par le design, et non ajoutée après coup.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "La garde-robe modulaire, l'avenir de la mode durable ? | DECLIC"
+      },
+      {
+       "key": "meta_description",
+       "value": "Les garde-robes modulaires sont une approche de conception ancrée dans l'histoire. Découvrez pourquoi elles peuvent réduire la surconsommation et pourquoi « modulaire » ne signifie pas automatiquement « durable »."
+      }
+     ],
+     "de": [
+      {
+       "key": "title",
+       "value": "Ist eine modulare Garderobe die Zukunft nachhaltiger Mode?"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>Modulares Design ist nicht neu</strong></p>\n<p>Modulare Kleidung wird oft als Innovation dargestellt, doch sie hat eine lange Geschichte. Schon im Mittelalter wurden Kleidungsstücke mit abnehmbaren Elementen entworfen, vor allem mit Ärmeln. So liess sich dasselbe Outfit je nach Anlass oder Stand verwandeln. Aus dieser Praxis entstand sogar die französische Redewendung «C’est une autre paire de manches», wörtlich «ein anderes Paar Ärmel». Modularität war lange eine praktische Designlösung. Heute kehrt sie als Antwort auf moderne Herausforderungen zurück.</p>\n<p><strong>Warum modulare Garderoben heute sinnvoll sind</strong></p>\n<p>Eine modulare Garderobe ermöglicht mehr Looks mit weniger Kleidungsstücken. Wenn Teile so gestaltet sind, dass sie sich verbinden und anpassen lassen, kann ein einziges System mehrere Outfits ersetzen. Das verringert den Drang, ständig Neues zu kaufen, und verlängert die Lebensdauer jedes Teils. Weniger Teile, vielseitiger getragen, über längere Zeit. In einer Zeit von Überproduktion und Unternutzung ist Modularität eine logische Antwort, mit weniger mehr erreichen, durch Design.</p>\n<p><strong>Modular heisst nicht automatisch nachhaltig</strong></p>\n<p>Modularität allein reicht jedoch nicht. Ein modulares Kleidungsstück ist nicht von sich aus nachhaltig. Weitere wesentliche Kriterien zählen, etwa wo und wie produziert wird, die Arbeitsbedingungen, die Wahl der Materialien, Rückverfolgbarkeit, Zertifizierungen, Langlebigkeit, das Ende des Lebenszyklus und die Verpackung. Ohne diese Elemente droht Modularität eher ein Designmerkmal als eine verantwortungsvolle Lösung zu sein.</p>\n<p><strong>Nachhaltigkeit muss von Anfang an mitgedacht werden</strong></p>\n<p>Eine wirklich nachhaltige Garderobe lässt sich nicht nachträglich korrigieren, indem man ein Material durch eine «ökologischere» Alternative ersetzt. Nachhaltigkeit muss vom Beginn des Designprozesses an integriert sein. In Verbindung mit verantwortungsvoller Produktion, durchdachter Materialwahl und langfristiger Nutzung wird Modularität zu einem wirkungsvollen Werkzeug. So gesehen sind modulare Garderoben nicht nur ein Trend, sondern ein Beispiel dafür, wie Nachhaltigkeit von Anfang an in die Mode eingebaut werden sollte, statt erst im Nachhinein ergänzt zu werden.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Ist eine modulare Garderobe die Zukunft nachhaltiger Mode? | DECLIC"
+      },
+      {
+       "key": "meta_description",
+       "value": "Modulare Garderoben haben eine lange Geschichte. Erfahre, warum sie Überkonsum reduzieren können und warum modular nicht automatisch nachhaltig heisst."
+      }
+     ],
+     "it": [
+      {
+       "key": "title",
+       "value": "L'armadio modulare è il futuro della moda sostenibile?"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>Il design modulare non è una novità</strong></p>\n<p>L'abbigliamento modulare viene spesso presentato come un'innovazione, eppure affonda le sue radici nella storia. Già nel Medioevo, gli indumenti erano disegnati con elementi staccabili, in particolare le maniche, consentendo a chi li indossava di trasformare lo stesso abito a seconda dell'occasione o dello status. Questa pratica ha persino dato origine all'espressione francese \"C’est une autre paire de manches\", che si riferisce letteralmente al cambio delle maniche. La modularità è stata a lungo una soluzione di design pratica. Oggi riemerge come risposta alle sfide moderne.</p>\n<p><strong>Perché gli armadi modulari hanno senso oggi</strong></p>\n<p>Un armadio modulare consente più look con meno capi. Progettando capi che si connettono e si adattano, un unico sistema può sostituire più outfit. Questo approccio riduce la necessità di acquistare costantemente nuovi vestiti, prolungando al contempo la vita di ogni capo. Meno articoli, indossati in più modi, per un tempo più lungo. In un contesto di sovrapproduzione e sottoutilizzo, la modularità offre una risposta logica, fare di più con meno, per design.</p>\n<p><strong>La modularità non significa automaticamente sostenibilità</strong></p>\n<p>Tuttavia, la modularità da sola non basta. Un capo modulare non è sostenibile per impostazione predefinita. Devono essere presi in considerazione altri criteri essenziali, ad esempio dove e come viene prodotto l'abbigliamento, le condizioni di lavoro, la scelta dei materiali, la tracciabilità, le certificazioni, la durabilità, la fine del ciclo di vita e l'imballaggio. Senza questi elementi, la modularità rischia di diventare una caratteristica di design piuttosto che una soluzione responsabile.</p>\n<p><strong>La sostenibilità deve essere progettata fin dall'inizio</strong></p>\n<p>Un guardaroba veramente sostenibile non può essere sistemato dopo la creazione semplicemente sostituendo un materiale con un'alternativa più \"eco\". La sostenibilità deve essere integrata fin dall'inizio del processo di progettazione. Quando la modularità è combinata con una produzione responsabile, scelte ponderate dei materiali e un uso a lungo termine, diventa uno strumento potente. In questo senso, gli armadi modulari non sono solo una tendenza, sono un esempio di come la sostenibilità dovrebbe essere integrata nella moda fin dalla fase di progettazione, non aggiunta in seguito.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "L'armadio modulare è il futuro della moda sostenibile? | DECLIC"
+      },
+      {
+       "key": "meta_description",
+       "value": "Gli armadi modulari sono un approccio al design radicato nella storia. Scopri perché possono ridurre il sovraconsumo e perché \"modulare\" non significa automaticamente \"sostenibile\"."
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/Page/713021292893",
+     "handle": "shop",
+     "body": "",
+     "fr": [
+      {
+       "key": "title",
+       "value": "Boutique"
+      }
+     ],
+     "de": [
+      {
+       "key": "title",
+       "value": "Shop"
+      }
+     ],
+     "it": [
+      {
+       "key": "title",
+       "value": "Negozio"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/Page/713021325661",
+     "handle": "configurator",
+     "body": "",
+     "fr": [
+      {
+       "key": "title",
+       "value": "Configurateur"
+      }
+     ],
+     "de": [
+      {
+       "key": "title",
+       "value": "Konfigurator"
+      }
+     ],
+     "it": [
+      {
+       "key": "title",
+       "value": "Configuratore"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/Page/713021456733",
+     "handle": "about-us",
+     "body": "",
+     "fr": [
+      {
+       "key": "title",
+       "value": "À propos de nous"
+      },
+      {
+       "key": "meta_title",
+       "value": "À propos de DECLIC, marque suisse de mode durable à Lausanne"
+      },
+      {
+       "key": "meta_description",
+       "value": "DECLIC est une marque suisse de mode durable née à Lausanne. Un vestiaire modulable et modulaire de 9 pièces en TENCEL™, fabriqué au Portugal pour durer."
+      }
+     ],
+     "de": [
+      {
+       "key": "title",
+       "value": "Über uns"
+      },
+      {
+       "key": "meta_title",
+       "value": "Über DECLIC, nachhaltige Schweizer Modemarke aus Lausanne"
+      },
+      {
+       "key": "meta_description",
+       "value": "DECLIC ist eine nachhaltige Schweizer Modemarke aus Lausanne. Eine modulare Garderobe aus 9 Teilen aus TENCEL™, in Portugal gefertigt, um lange zu halten."
+      }
+     ],
+     "it": [
+      {
+       "key": "title",
+       "value": "Chi siamo"
+      },
+      {
+       "key": "meta_title",
+       "value": "Chi siamo, DECLIC, marchio svizzero di moda sostenibile a Losanna"
+      },
+      {
+       "key": "meta_description",
+       "value": "DECLIC è un marchio svizzero di moda sostenibile nato a Losanna. Un guardaroba modulare di 9 capi in TENCEL™, prodotto in Portogallo per durare."
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/Page/713021522269",
+     "handle": "your-privacy-choices",
+     "body": "<p><link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdn.shopify.com/shopifycloud/privacy-banner/data-sale-opt-out.css\"> <meta charset=\"utf-8\"></p>\n<p>As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and similar technologies. We may also share this personal information with third parties, including advertising partners. We do this in order to show you ads on other websites that are more relevant to your interests and for other reasons outlined in our privacy policy.</p>\n<p>Sharing of personal information for targeted advertising based on your interaction on different websites may be considered \"sales\", \"sharing\", or \"targeted advertising\" under certain U.S. state privacy laws. Depending on where you live, you may have the right to opt out of these activities. If you would like to exercise this opt-out right, please follow the instructions below.</p>\n<p>If you visit our website with the Global Privacy Control opt-out preference signal enabled, depending on where you are, we will treat this as a request to opt-out of activity that may be considered a “sale” or “sharing” of personal information or other uses that may be considered targeted advertising for the device and browser you used to visit our website.</p>\n<div id=\"pc--optOutFormContainer\" data-not-applicable='To opt out of the \"sale\" or \"sharing\" of your personal information collected using cookies and other device-based identifiers as described above, you must be browsing from one of the applicable US states referred to above.' data-description='If you would like to opt out of activity that may be considered a \"sale\" or \"share,\" or \"targeted advertising\", please submit your email.' data-email-label=\"Email\" data-success=\"Opted-out successfully\" data-error=\"A problem occurred, try submitting your email again\" data-form-description=\"By clicking “opt out“, the browser on this device will be opted out of sharing personal data. If you select the checkbox and enter an email, the related customer account will also be opted out.\" data-form-email-label=\"Email\" data-form-opt-out-account-label=\"Don't share data from my account (optional)\" data-form-button-text=\"Opt out\" data-form-opted-out=\"The browser on this device is opted out\" data-form-success=\"You have successfully opted out\" data-form-error=\"A problem occurred, please try again\"></div>",
+     "fr": [
+      {
+       "key": "title",
+       "value": "Vos choix en matière de confidentialité"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdn.shopify.com/shopifycloud/privacy-banner/data-sale-opt-out.css\"> <meta charset=\"utf-8\"></p>\n<p>Comme décrit dans notre Politique de confidentialité, nous collectons des informations personnelles lors de vos interactions avec nous et notre site web, y compris par le biais de cookies et de technologies similaires. Nous pouvons également partager ces informations personnelles avec des tiers, y compris des partenaires publicitaires. Nous le faisons afin de vous montrer des publicités sur d'autres sites web qui sont plus pertinentes pour vos intérêts et pour d'autres raisons décrites dans notre politique de confidentialité.</p>\n<p>Le partage d'informations personnelles à des fins de publicité ciblée basée sur votre interaction sur différents sites web peut être considéré comme une « vente », un « partage » ou une « publicité ciblée » en vertu de certaines lois sur la protection de la vie privée des États américains. Selon l'endroit où vous vivez, vous pouvez avoir le droit de refuser ces activités. Si vous souhaitez exercer ce droit de refus, veuillez suivre les instructions ci-dessous.</p>\n<p>Si vous visitez notre site web avec le signal de préférence de désinscription du Global Privacy Control activé, selon l'endroit où vous vous trouvez, nous traiterons cela comme une demande de désinscription d'une activité qui peut être considérée comme une « vente » ou un « partage » d'informations personnelles ou d'autres utilisations qui peuvent être considérées comme de la publicité ciblée pour l'appareil et le navigateur que vous avez utilisés pour visiter notre site web.</p>\n<div id=\"pc--optOutFormContainer\" data-not-applicable='Pour refuser la « vente » ou le « partage » de vos informations personnelles collectées à l’aide de cookies et d’autres identifiants basés sur l’appareil, comme décrit ci-dessus, vous devez naviguer depuis l’un des États américains applicables mentionnés ci-dessus.' data-description='Si vous souhaitez vous désinscrire de toute activité pouvant être considérée comme une « vente », un « partage » ou une « publicité ciblée », veuillez soumettre votre adresse e-mail.' data-email-label=\"E-mail\" data-success=\"Désinscription réussie\" data-error=\"Un problème est survenu, veuillez réessayer de soumettre votre e-mail\" data-form-description=\"En cliquant sur « Se désinscrire », le navigateur de cet appareil sera désinscrit du partage de données personnelles. Si vous cochez la case et saisissez une adresse e-mail, le compte client associé sera également désinscrit.\" data-form-email-label=\"E-mail\" data-form-opt-out-account-label=\"Ne pas partager les données de mon compte (facultatif)\" data-form-button-text=\"Se désinscrire\" data-form-opted-out=\"Le navigateur sur cet appareil est désinscrit\" data-form-success=\"Vous avez été désinscrit avec succès\" data-form-error=\"Un problème est survenu, veuillez réessayer\"></div>"
+      }
+     ],
+     "de": [],
+     "it": [
+      {
+       "key": "title",
+       "value": "Le tue scelte sulla privacy"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdn.shopify.com/shopifycloud/privacy-banner/data-sale-opt-out.css\"> <meta charset=\"utf-8\"></p>\n<p>Come descritto nella nostra Informativa sulla privacy, raccogliamo informazioni personali dalle tue interazioni con noi e il nostro sito web, anche tramite cookie e tecnologie simili. Potremmo anche condividere queste informazioni personali con terze parti, inclusi i partner pubblicitari. Lo facciamo per mostrarti annunci su altri siti web che sono più pertinenti ai tuoi interessi e per altri motivi delineati nella nostra informativa sulla privacy.</p>\n<p>La condivisione di informazioni personali per la pubblicità mirata basata sulla tua interazione su diversi siti web può essere considerata \"vendita\", \"condivisione\" o \"pubblicità mirata\" ai sensi di alcune leggi sulla privacy statali degli Stati Uniti. A seconda di dove vivi, potresti avere il diritto di opporti a queste attività. Se desideri esercitare questo diritto di opposizione, segui le istruzioni seguenti.</p>\n<p>Se visiti il nostro sito web con il segnale di preferenza di disattivazione del Global Privacy Control abilitato, a seconda di dove ti trovi, lo tratteremo come una richiesta di disattivazione dell'attività che può essere considerata una \"vendita\" o \"condivisione\" di informazioni personali o altri usi che possono essere considerati pubblicità mirata per il dispositivo e il browser che hai utilizzato per visitare il nostro sito web.</p>\n<div id=\"pc--optOutFormContainer\" data-not-applicable='Per disattivare la \"vendita\" o la \"condivisione\" delle tue informazioni personali raccolte utilizzando cookie e altri identificatori basati sul dispositivo come descritto sopra, devi navigare da uno degli Stati Uniti applicabili a cui si è fatto riferimento sopra.' data-description='Se desideri disattivare l'attività che può essere considerata una \"vendita\" o una \"condivisione\" o una \"pubblicità mirata\", invia la tua e-mail.' data-email-label=\"Email\" data-success=\"Disattivazione completata con successo\" data-error=\"Si è verificato un problema, prova a inviare nuovamente la tua e-mail\" data-form-description=\"Facendo clic su 'Disattiva', il browser su questo dispositivo verrà disattivato dalla condivisione dei dati personali. Se selezioni la casella di controllo e inserisci un'e-mail, anche l'account cliente correlato verrà disattivato.\" data-form-email-label=\"E-mail\" data-form-opt-out-account-label=\"Non condividere i dati dal mio account (facoltativo)\" data-form-button-text=\"Disattiva\" data-form-opted-out=\"Il browser su questo dispositivo è disattivato\" data-form-success=\"Hai disattivato con successo\" data-form-error=\"Si è verificato un problema, riprova\"></div>"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/Page/713021587805",
+     "handle": "sustainable-consulting",
+     "body": "",
+     "fr": [
+      {
+       "key": "title",
+       "value": "Consulting durable"
+      },
+      {
+       "key": "meta_title",
+       "value": "Consultante RSE à Lausanne, accompagnement EcoVadis et bilan carbone | DECLIC"
+      },
+      {
+       "key": "meta_description",
+       "value": "Consultante RSE à Lausanne, passée par Gucci et Burberry. Accompagnement EcoVadis, certifications RJC et FSC, bilan carbone et rapports RSE, en Suisse romande et dans toute la Suisse."
+      }
+     ],
+     "de": [
+      {
+       "key": "title",
+       "value": "Nachhaltigkeitsberatung"
+      },
+      {
+       "key": "meta_title",
+       "value": "Nachhaltigkeitsberatung und CSR Beratung Schweiz, EcoVadis und CO2 Bilanz | DECLIC"
+      },
+      {
+       "key": "meta_description",
+       "value": "CSR Beraterin in Lausanne mit Erfahrung bei Gucci und Burberry. Begleitung bei EcoVadis, RJC und FSC Zertifizierungen, CO2 Bilanz und CSR Berichten in der ganzen Schweiz."
+      }
+     ],
+     "it": [
+      {
+       "key": "title",
+       "value": "Consulenza Sostenibile"
+      },
+      {
+       "key": "meta_title",
+       "value": "Consulente CSR e sostenibilità in Svizzera, EcoVadis e impronta di carbonio | DECLIC"
+      },
+      {
+       "key": "meta_description",
+       "value": "Consulente CSR a Losanna con esperienza da Gucci e Burberry. Accompagnamento EcoVadis, certificazioni RJC e FSC, impronta di carbonio e report CSR in tutta la Svizzera, anche in Ticino."
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/Page/729955893597",
+     "handle": "modular-fashion-guide",
+     "body": "<p><strong>Modular fashion means wearing more with less.</strong> Instead of buying a new garment for every occasion, you choose a few pieces designed to transform, connect and combine with each other. DECLIC, a Swiss modular clothing brand, built its entire collection on this idea. With 9 pieces, you can create more than 200 outfits.</p>\n<h2>What is modular clothing?</h2>\n<p>A modular garment can be worn in several ways, thanks to two things.</p>\n<ul>\n<li>\n<strong>It transforms.</strong> The same piece changes shape depending on how you wear it. <a href=\"/products/top-1-wh\">TOP 1</a> can be worn both ways, with the neckline at the front or the back. <a href=\"/products/top-2-wh\">TOP 2</a> is worn open as a vest or closed as a top. <a href=\"/products/bottom-1\">BOTTOM 1</a> switches from a flared to a straight cut.</li>\n<li>\n<strong>It connects.</strong> Elements attach and detach. A sleeve is added to a top, and a top and a bottom form a dress.</li>\n</ul>\n<p>One piece can replace several garments.</p>\n<p>The idea is not new. In the Middle Ages, sleeves were already detachable so people could change outfits for the occasion. The French expression \"c'est une autre paire de manches\" (literally, \"that's another pair of sleeves\") comes from this.</p>\n<h2>How does the DECLIC system work?</h2>\n<p>The DECLIC collection is built on three families of pieces, in black and white, and each one can already be worn in several ways on its own.</p>\n<ul>\n<li>\n<strong><a href=\"/collections/tops\">Tops.</a></strong> TOP 1 is worn both ways. TOP 2 is worn open or closed. <a href=\"/products/top-3-wh\">TOP 3</a> changes from a strapless bustier to asymmetric or a tank top.</li>\n<li>\n<strong><a href=\"/collections/sleeves\">Sleeves.</a></strong> SLEEVES 1, 2 and 3 are long and flared, fitted, or short. Wear just one for an asymmetric look, or both.</li>\n<li>\n<strong><a href=\"/collections/bottoms\">Bottoms.</a></strong> BOTTOM 1 is worn flared or straight. <a href=\"/products/bottom-2-wh\">BOTTOM 2</a> is worn with a front or side opening. <a href=\"/products/bottom-3-wh\">BOTTOM 3</a> becomes a skirt or shorts.</li>\n</ul>\n<p>The pieces then attach to each other with nickel-free press studs. A top and a bottom form a dress. TOP 2 and BOTTOM 2 together form a long jacket. Black and white mix freely too, which multiplies the combinations even further.</p>\n<p>The <a href=\"/pages/configurator\">3D configurator</a> lets you try combinations live and create your outfit online.</p>\n<h2>How many outfits from 9 pieces?</h2>\n<p>With the 9 DECLIC pieces, you can create more than 200 outfits. Even a single set changes a lot. <a href=\"/products/premier-declic\">Premier DECLIC</a>, which brings together TOP 1 and SLEEVES 1, gives six looks on its own.</p>\n<h2>How is modular fashion different from a capsule wardrobe?</h2>\n<p>A capsule wardrobe brings together a few garments that are easy to match. Modular fashion goes further, because each piece transforms itself. You don't just combine a top and a bottom, you change the cut, the length or the shape of the garment.</p>\n<h2>Is modular fashion sustainable?</h2>\n<p>Not automatically. A modular garment is only sustainable if it is also well made (see our article <a href=\"/pages/modular-wardrobe-sustainable-fashion\">Is a Modular Wardrobe the Future of Sustainable Fashion?</a>). At DECLIC, the pieces are made in Portugal in TENCEL™, OEKO-TEX® certified. They are designed to be worn for a long time, in many ways. Fewer pieces, worn more often, for longer.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>Do I need to buy the whole collection?</strong> No. You can start with a single piece or with Premier DECLIC, then add more over time.</p>\n<p><strong>Can pieces in different colours be combined?</strong> Yes. Black and white mix freely.</p>\n<p><strong>Where is DECLIC from?</strong> DECLIC is a Swiss modular clothing brand. The pieces are made in Portugal.</p>",
+     "fr": [
+      {
+       "key": "title",
+       "value": "Le guide de la mode modulaire"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>La mode modulaire, c'est porter plus avec moins.</strong> Au lieu d'acheter un nouveau vêtement pour chaque occasion, on choisit quelques pièces conçues pour se transformer, s'assembler et se combiner entre elles. DECLIC, marque suisse de vêtements modulaires, a construit toute sa collection sur ce principe. Avec 9 pièces, on crée plus de 200 tenues.</p>\n<h2>Qu'est-ce qu'un vêtement modulaire ?</h2>\n<p>Un vêtement modulaire peut se porter de plusieurs façons, et ça passe par deux choses.</p>\n<ul><li><strong>Il se transforme.</strong> La même pièce change de forme selon la façon dont on la porte. Le <a href=\"/FR-CH/products/top-1-wh\">TOP 1</a> se met dans les deux sens, avec l'encolure devant ou derrière. Le <a href=\"/FR-CH/products/top-2-wh\">TOP 2</a> se porte ouvert comme un gilet ou fermé comme un top. Le <a href=\"/FR-CH/products/bottom-1\">BOTTOM 1</a> passe d'une coupe évasée à une coupe droite.</li><li><strong>Il s'assemble.</strong> Des éléments s'attachent et se détachent. Une manche s'ajoute à un top, un top et un bas forment une robe.</li></ul>\n<p>Une seule pièce remplace ainsi plusieurs vêtements.</p>\n<p>L'idée n'est pas nouvelle. Au Moyen Âge, les manches se détachaient déjà pour changer de tenue selon l'occasion. L'expression « c'est une autre paire de manches » vient de là.</p>\n<h2>Comment fonctionne le système DECLIC ?</h2>\n<p>La collection DECLIC repose sur trois familles de pièces, en noir et en blanc, et chacune se porte déjà de plusieurs façons à elle seule.</p>\n<ul><li><strong><a href=\"/FR-CH/collections/tops\">Les tops.</a></strong> Le TOP 1 se porte dans les deux sens. Le TOP 2 se porte ouvert ou fermé. Le <a href=\"/FR-CH/products/top-3-wh\">TOP 3</a> passe de bustier sans bretelles à asymétrique ou à débardeur.</li><li><strong><a href=\"/FR-CH/collections/sleeves\">Les manches.</a></strong> Les SLEEVES 1, 2 et 3 sont longues évasées, ajustées ou courtes. On en met une seule pour un look asymétrique, ou les deux.</li><li><strong><a href=\"/FR-CH/collections/bottoms\">Les bas.</a></strong> Le BOTTOM 1 se porte évasé ou droit. Le <a href=\"/FR-CH/products/bottom-2-wh\">BOTTOM 2</a> se porte avec l'ouverture devant ou sur le côté. Le <a href=\"/FR-CH/products/bottom-3-wh\">BOTTOM 3</a> devient une jupe ou un short.</li></ul>\n<p>Les pièces s'attachent ensuite entre elles par des boutons-pression sans nickel. Un top et un bas forment une robe. Le TOP 2 et le BOTTOM 2 ensemble forment une veste longue. Le noir et le blanc se mélangent aussi, ce qui multiplie encore les combinaisons.</p>\n<p>Le <a href=\"/FR-CH/pages/configurator\">configurateur 3D</a> permet d'essayer les combinaisons en direct et de créer sa tenue en ligne.</p>\n<h2>Combien de tenues avec 9 pièces ?</h2>\n<p>Avec les 9 pièces DECLIC, on peut créer plus de 200 tenues. Même une seule pièce change déjà beaucoup de choses. Le <a href=\"/FR-CH/products/premier-declic\">Premier DECLIC</a>, qui réunit le TOP 1 et les SLEEVES 1, donne à lui seul six looks.</p>\n<h2>Mode modulaire ou garde-robe capsule, quelle différence ?</h2>\n<p>Une garde-robe capsule réunit peu de vêtements faciles à associer. La mode modulaire va plus loin, car chaque pièce se transforme elle-même. On ne se contente pas de combiner un haut et un bas, on change la coupe, la longueur ou la forme du vêtement.</p>\n<h2>La mode modulaire est-elle durable ?</h2>\n<p>Pas automatiquement. Un vêtement modulaire n'est durable que s'il est aussi bien produit (voir notre article <a href=\"/FR-CH/pages/modular-wardrobe-sustainable-fashion\">La garde-robe modulaire, avenir de la mode durable ?</a>). Chez DECLIC, les pièces sont fabriquées au Portugal en TENCEL™, certifié OEKO-TEX®. Elles sont pensées pour être portées longtemps, de nombreuses façons. Moins de pièces, portées plus souvent, pendant plus longtemps.</p>\n<h2>Questions fréquentes</h2>\n<p><strong>Faut-il acheter toute la collection ?</strong> Non. On peut commencer avec une seule pièce ou avec le Premier DECLIC, puis compléter petit à petit.</p>\n<p><strong>Les pièces de couleurs différentes se combinent-elles ?</strong> Oui. Le noir et le blanc s'associent librement.</p>\n<p><strong>Où est créée la marque DECLIC ?</strong> DECLIC est une marque suisse de vêtements modulaires. Les pièces sont fabriquées au Portugal.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Le guide de la mode modulaire | DECLIC"
+      },
+      {
+       "key": "meta_description",
+       "value": "Qu'est-ce qu'un vêtement modulaire ? Des pièces qui se transforment et s'assemblent, 9 pièces pour plus de 200 tenues. Le guide de DECLIC, marque suisse de mode modulaire."
+      }
+     ],
+     "de": [
+      {
+       "key": "title",
+       "value": "Der Leitfaden zur modularen Mode"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>Modulare Mode heisst, mehr zu tragen mit weniger.</strong> Statt für jeden Anlass ein neues Kleidungsstück zu kaufen, wählt man wenige Teile, die sich verwandeln, verbinden und miteinander kombinieren lassen. DECLIC, eine Schweizer Marke für modulare Kleidung, hat ihre ganze Kollektion auf diesem Prinzip aufgebaut. Mit 9 Teilen entstehen mehr als 200 Outfits.</p>\n<h2>Was ist modulare Kleidung?</h2>\n<p>Ein modulares Kleidungsstück lässt sich auf verschiedene Arten tragen, und das gelingt auf zwei Wegen.</p>\n<ul><li><strong>Es verwandelt sich.</strong> Dasselbe Teil verändert seine Form, je nachdem, wie man es trägt. <a href=\"/DE-CH/products/top-1-wh\">TOP 1</a> lässt sich in beide Richtungen tragen, mit dem Ausschnitt vorne oder hinten. <a href=\"/DE-CH/products/top-2-wh\">TOP 2</a> wird offen als Weste oder geschlossen als Top getragen. <a href=\"/DE-CH/products/bottom-1\">BOTTOM 1</a> wechselt von einem ausgestellten zu einem geraden Schnitt.</li><li><strong>Es verbindet sich.</strong> Elemente lassen sich an- und abknöpfen. Ein Ärmel kommt an ein Top, ein Top und ein Unterteil ergeben ein Kleid.</li></ul>\n<p>So ersetzt ein einziges Teil mehrere Kleidungsstücke.</p>\n<p>Die Idee ist nicht neu. Schon im Mittelalter waren Ärmel abnehmbar, damit man die Kleidung dem Anlass anpassen konnte. Der französische Ausdruck «c'est une autre paire de manches» (wörtlich «das ist ein anderes Paar Ärmel») stammt daher.</p>\n<h2>Wie funktioniert das DECLIC-System?</h2>\n<p>Die DECLIC-Kollektion besteht aus drei Familien von Teilen, in Schwarz und Weiss, und jedes Teil lässt sich schon für sich allein auf mehrere Arten tragen.</p>\n<ul><li><strong><a href=\"/DE-CH/collections/tops\">Tops.</a></strong> TOP 1 wird in beide Richtungen getragen. TOP 2 wird offen oder geschlossen getragen. <a href=\"/DE-CH/products/top-3-wh\">TOP 3</a> wird vom trägerlosen Bustier zum asymmetrischen Top oder Tanktop.</li><li><strong><a href=\"/DE-CH/collections/sleeves\">Ärmel.</a></strong> SLEEVES 1, 2 und 3 sind lang und ausgestellt, anliegend oder kurz. Nur einer für einen asymmetrischen Look, oder beide.</li><li><strong><a href=\"/DE-CH/collections/bottoms\">Unterteile.</a></strong> BOTTOM 1 wird ausgestellt oder gerade getragen. <a href=\"/DE-CH/products/bottom-2-wh\">BOTTOM 2</a> wird mit Öffnung vorne oder seitlich getragen. <a href=\"/DE-CH/products/bottom-3-wh\">BOTTOM 3</a> wird zum Rock oder zur Shorts.</li></ul>\n<p>Die Teile werden mit nickelfreien Druckknöpfen miteinander verbunden. Ein Top und ein Unterteil ergeben ein Kleid. TOP 2 und BOTTOM 2 zusammen ergeben eine lange Jacke. Schwarz und Weiss lassen sich ebenfalls frei mischen, was die Kombinationen noch vervielfacht.</p>\n<p>Mit dem <a href=\"/DE-CH/pages/configurator\">3D-Konfigurator</a> kann man die Kombinationen live ausprobieren und sein Outfit online gestalten.</p>\n<h2>Wie viele Outfits mit 9 Teilen?</h2>\n<p>Mit den 9 DECLIC-Teilen lassen sich mehr als 200 Outfits kreieren. Schon ein einzelnes Set verändert viel. <a href=\"/DE-CH/products/premier-declic\">Premier DECLIC</a> vereint TOP 1 und SLEEVES 1 und ergibt allein sechs Looks.</p>\n<h2>Modulare Mode oder Capsule Wardrobe, was ist der Unterschied?</h2>\n<p>Eine Capsule Wardrobe besteht aus wenigen, leicht kombinierbaren Kleidungsstücken. Modulare Mode geht weiter, denn jedes Teil verwandelt sich selbst. Man kombiniert nicht nur Ober- und Unterteil, man verändert Schnitt, Länge oder Form des Kleidungsstücks.</p>\n<h2>Ist modulare Mode nachhaltig?</h2>\n<p>Nicht automatisch. Ein modulares Kleidungsstück ist nur nachhaltig, wenn es auch gut produziert wird (siehe unseren Artikel <a href=\"/DE-CH/pages/modular-wardrobe-sustainable-fashion\">Ist die modulare Garderobe die Zukunft der nachhaltigen Mode?</a>). Bei DECLIC werden die Teile in Portugal aus TENCEL™ gefertigt, OEKO-TEX® zertifiziert. Sie sind dafür gemacht, lange und auf viele Arten getragen zu werden. Weniger Teile, öfter getragen, länger genutzt.</p>\n<h2>Häufige Fragen</h2>\n<p><strong>Muss ich die ganze Kollektion kaufen?</strong> Nein. Man kann mit einem einzelnen Teil oder mit Premier DECLIC beginnen und nach und nach ergänzen.</p>\n<p><strong>Lassen sich Teile in verschiedenen Farben kombinieren?</strong> Ja. Schwarz und Weiss lassen sich frei kombinieren.</p>\n<p><strong>Woher kommt DECLIC?</strong> DECLIC ist eine Schweizer Marke für modulare Kleidung. Die Teile werden in Portugal gefertigt.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Der Leitfaden zur modularen Mode | DECLIC"
+      },
+      {
+       "key": "meta_description",
+       "value": "Was ist modulare Kleidung? Teile, die sich verwandeln und verbinden, 9 Teile für über 200 Outfits. Der Leitfaden von DECLIC, Schweizer Marke für modulare Mode."
+      }
+     ],
+     "it": [
+      {
+       "key": "title",
+       "value": "La guida alla moda modulare"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>La moda modulare significa indossare di più con meno.</strong> Invece di comprare un nuovo capo per ogni occasione, si scelgono pochi pezzi pensati per trasformarsi, unirsi e combinarsi tra loro. DECLIC, marchio svizzero di abbigliamento modulare, ha costruito tutta la sua collezione su questo principio. Con 9 pezzi si creano più di 200 outfit.</p>\n<h2>Che cos'è un capo modulare?</h2>\n<p>Un capo modulare si può indossare in diversi modi, grazie a due aspetti.</p>\n<ul><li><strong>Si trasforma.</strong> Lo stesso pezzo cambia forma a seconda di come lo si indossa. Il <a href=\"/IT-CH/products/top-1-wh\">TOP 1</a> si indossa nei due sensi, con lo scollo davanti o dietro. Il <a href=\"/IT-CH/products/top-2-wh\">TOP 2</a> si porta aperto come un gilet o chiuso come un top. Il <a href=\"/IT-CH/products/bottom-1\">BOTTOM 1</a> passa da un taglio svasato a un taglio dritto.</li><li><strong>Si assembla.</strong> Gli elementi si attaccano e si staccano. Una manica si aggiunge a un top, un top e un pezzo sotto formano un abito.</li></ul>\n<p>Un solo pezzo sostituisce così diversi capi.</p>\n<p>L'idea non è nuova. Nel Medioevo le maniche erano già staccabili, per cambiare abito a seconda dell'occasione. L'espressione francese «c'est une autre paire de manches» (letteralmente «è un altro paio di maniche») nasce da qui.</p>\n<h2>Come funziona il sistema DECLIC?</h2>\n<p>La collezione DECLIC si basa su tre famiglie di pezzi, in nero e in bianco, e ognuno si può già indossare in più modi da solo.</p>\n<ul><li><strong><a href=\"/IT-CH/collections/tops\">I top.</a></strong> Il TOP 1 si indossa nei due sensi. Il TOP 2 si porta aperto o chiuso. Il <a href=\"/IT-CH/products/top-3-wh\">TOP 3</a> passa da bustier senza spalline ad asimmetrico o a canottiera.</li><li><strong><a href=\"/IT-CH/collections/sleeves\">Le maniche.</a></strong> Le SLEEVES 1, 2 e 3 sono lunghe svasate, aderenti o corte. Se ne mette una sola per un look asimmetrico, oppure tutte e due.</li><li><strong><a href=\"/IT-CH/collections/bottoms\">I pezzi sotto.</a></strong> Il BOTTOM 1 si porta svasato o dritto. Il <a href=\"/IT-CH/products/bottom-2-wh\">BOTTOM 2</a> si porta con l'apertura davanti o di lato. Il <a href=\"/IT-CH/products/bottom-3-wh\">BOTTOM 3</a> diventa una gonna o uno short.</li></ul>\n<p>I pezzi si uniscono poi tra loro con bottoni a pressione senza nichel. Un top e un pezzo sotto formano un abito. Il TOP 2 e il BOTTOM 2 insieme formano una giacca lunga. Anche il nero e il bianco si mescolano liberamente, moltiplicando ancora le combinazioni.</p>\n<p>Il <a href=\"/IT-CH/pages/configurator\">configuratore 3D</a> permette di provare le combinazioni dal vivo e di creare il proprio outfit online.</p>\n<h2>Quanti outfit con 9 pezzi?</h2>\n<p>Con i 9 pezzi DECLIC si possono creare più di 200 outfit. Anche un solo set cambia già molto. Il <a href=\"/IT-CH/products/premier-declic\">Premier DECLIC</a>, che riunisce il TOP 1 e le SLEEVES 1, offre da solo sei look.</p>\n<h2>Moda modulare o guardaroba capsule, qual è la differenza?</h2>\n<p>Un guardaroba capsule riunisce pochi capi facili da abbinare. La moda modulare va oltre, perché ogni pezzo si trasforma da sé. Non ci si limita a combinare un sopra e un sotto, si cambia il taglio, la lunghezza o la forma del capo.</p>\n<h2>La moda modulare è sostenibile?</h2>\n<p>Non automaticamente. Un capo modulare è sostenibile solo se è anche prodotto bene (vedi il nostro articolo <a href=\"/IT-CH/pages/modular-wardrobe-sustainable-fashion\">Il guardaroba modulare è il futuro della moda sostenibile?</a>). Da DECLIC i pezzi sono prodotti in Portogallo in TENCEL™, certificato OEKO-TEX®. Sono pensati per essere indossati a lungo, in molti modi. Meno pezzi, indossati più spesso, più a lungo.</p>\n<h2>Domande frequenti</h2>\n<p><strong>Bisogna comprare tutta la collezione?</strong> No. Si può iniziare con un solo pezzo o con il Premier DECLIC, e completare poco a poco.</p>\n<p><strong>I pezzi di colori diversi si possono combinare?</strong> Sì. Il nero e il bianco si abbinano liberamente.</p>\n<p><strong>Da dove viene DECLIC?</strong> DECLIC è un marchio svizzero di abbigliamento modulare. I pezzi sono prodotti in Portogallo.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "La guida alla moda modulare | DECLIC"
+      },
+      {
+       "key": "meta_description",
+       "value": "Che cos'è un capo modulare? Pezzi che si trasformano e si assemblano, 9 pezzi per oltre 200 outfit. La guida di DECLIC, marchio svizzero di moda modulare."
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/Page/729962545501",
+     "handle": "modular-vs-convertible-clothing",
+     "body": "<p>Modular. Convertible.</p>\n<p>Two words we often use as if they meant the same thing. And yet, they don't.</p>\n<p>So, is your garment modular, convertible… or both?</p>\n<h2>Convertible is what a garment can do</h2>\n<p>A convertible garment can adapt. You wear it one way, then another.</p>\n<p>Think of a reversible top, worn with the neckline at the front or the back. Or a blouse worn open like a vest, then closed like a top. The piece stays the same, but its shape changes.</p>\n<p>It's the same idea as a convertible sofa or a convertible car. One object, several uses.</p>\n<h2>Modular is how a garment is built</h2>\n<p>A modular garment is made of modules. Separate elements that you attach and detach.</p>\n<p>A sleeve that snaps onto a top. A top and a skirt that become a dress. Each piece exists on its own, and takes on a new meaning with the others.</p>\n<p>It's no longer just a garment. It's a system.</p>\n<h2>So, which one should you choose?</h2>\n<p>Good news, you don't have to choose.</p>\n<p>A modular garment is almost always convertible, since you transform it by adding or removing elements. But a convertible garment isn't necessarily modular. Trousers with a drawstring are adjustable. That doesn't make them part of a system.</p>\n<h2>And at DECLIC?</h2>\n<p>At DECLIC, we wanted both.</p>\n<p>Each piece is convertible on its own. <a href=\"/products/top-1-wh\">TOP 1</a> can be worn both ways. <a href=\"/products/bottom-1\">BOTTOM 1</a> switches from a flared to a straight cut. <a href=\"/products/bottom-3-wh\">BOTTOM 3</a> becomes a skirt or shorts.</p>\n<p>And every piece is modular. They attach to each other with nickel-free press studs. <a href=\"/collections/sleeves\">Sleeves</a> snap onto <a href=\"/collections/tops\">tops</a>, and tops and <a href=\"/collections/bottoms\">bottoms</a> become dresses.</p>\n<p>The result? 9 pieces, more than 200 outfits.</p>\n<h2>Why does it matter?</h2>\n<p>Because every new way to wear a piece is one less garment to buy.</p>\n<p>The more convertible and modular a wardrobe is, the longer it lasts. And a wardrobe that lasts is the foundation of more responsible fashion.</p>\n<p>To go further, read our <a href=\"/pages/modular-fashion-guide\">guide to modular fashion</a>.</p>",
+     "fr": [
+      {
+       "key": "title",
+       "value": "Modulaire ou modulable, quelle différence ?"
+      },
+      {
+       "key": "body_html",
+       "value": "<p>Modulaire. Modulable.</p>\n<p>Deux mots presque identiques, qu'on utilise souvent l'un pour l'autre. Et pourtant, ils ne disent pas la même chose.</p>\n<p>Alors, ton vêtement est-il modulaire, modulable… ou les deux ?</p>\n<h2>Modulable, c'est ce qu'un vêtement sait faire</h2>\n<p>Un vêtement modulable peut s'adapter. On le porte d'une façon, puis d'une autre.</p>\n<p>Pense à un top réversible, qu'on met avec l'encolure devant ou derrière. Ou à une blouse qu'on porte ouverte comme un gilet, puis fermée comme un top. La pièce reste la même, mais sa forme change.</p>\n<p>Le mot vient de « moduler », c'est-à-dire faire varier. On parle d'ailleurs d'un canapé modulable ou d'un espace modulable.</p>\n<h2>Modulaire, c'est comment un vêtement est construit</h2>\n<p>Un vêtement modulaire est fait de modules. Des éléments séparés, qu'on assemble et qu'on détache.</p>\n<p>Une manche qui s'attache à un top. Un top et une jupe qui forment une robe. Chaque pièce existe seule, et elle prend un autre sens avec les autres.</p>\n<p>On ne parle plus d'un vêtement, mais d'un système.</p>\n<h2>Alors, lequel choisir ?</h2>\n<p>Bonne nouvelle, pas besoin de choisir.</p>\n<p>Un vêtement modulaire est presque toujours modulable, puisqu'on le transforme en ajoutant ou en retirant des éléments. Mais un vêtement modulable n'est pas forcément modulaire. Un pantalon avec un cordon de serrage est modulable. Il ne fait pas partie d'un système pour autant.</p>\n<h2>Et chez DECLIC ?</h2>\n<p>Chez DECLIC, on a voulu les deux.</p>\n<p>Chaque pièce est modulable à elle seule. Le <a href=\"/FR-CH/products/top-1-wh\">TOP 1</a> se porte dans les deux sens. Le <a href=\"/FR-CH/products/bottom-1\">BOTTOM 1</a> passe d'une coupe évasée à une coupe droite. Le <a href=\"/FR-CH/products/bottom-3-wh\">BOTTOM 3</a> devient jupe ou short.</p>\n<p>Et toutes les pièces sont modulaires. Elles s'attachent entre elles par des boutons-pression sans nickel. Les <a href=\"/FR-CH/collections/sleeves\">manches</a> s'ajoutent aux <a href=\"/FR-CH/collections/tops\">tops</a>, les tops et les <a href=\"/FR-CH/collections/bottoms\">bas</a> forment des robes.</p>\n<p>Résultat ? 9 pièces, plus de 200 tenues.</p>\n<h2>Pourquoi c'est important ?</h2>\n<p>Parce que chaque nouvelle façon de porter une pièce, c'est un vêtement de moins à acheter.</p>\n<p>Plus une garde-robe est modulable et modulaire, plus elle dure. Et une garde-robe qui dure, c'est la base d'une mode plus responsable.</p>\n<p>Pour aller plus loin, découvre notre <a href=\"/FR-CH/pages/modular-fashion-guide\">guide de la mode modulaire</a>.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Vêtement modulaire ou modulable, quelle différence ? | DECLIC"
+      },
+      {
+       "key": "meta_description",
+       "value": "Modulaire et modulable, ce n'est pas pareil. L'un dit ce qu'un vêtement sait faire, l'autre comment il est construit. Les explications de DECLIC."
+      }
+     ],
+     "de": [
+      {
+       "key": "title",
+       "value": "Modular oder wandelbar, was ist der Unterschied?"
+      },
+      {
+       "key": "body_html",
+       "value": "<p>Modular. Wandelbar.</p>\n<p>Zwei Begriffe, die oft so verwendet werden, als bedeuteten sie dasselbe. Und doch tun sie das nicht.</p>\n<p>Ist dein Kleidungsstück also modular, wandelbar… oder beides?</p>\n<h2>Wandelbar ist, was ein Kleidungsstück kann</h2>\n<p>Ein wandelbares Kleidungsstück passt sich an. Man trägt es auf eine Art, dann auf eine andere.</p>\n<p>Denk an ein Wendetop, das man mit dem Ausschnitt vorne oder hinten trägt. Oder an eine Bluse, die man offen wie eine Weste trägt und dann geschlossen wie ein Top. Das Teil bleibt dasselbe, aber seine Form verändert sich.</p>\n<p>Es ist dieselbe Idee wie bei einem Schlafsofa. Ein Gegenstand, mehrere Verwendungen.</p>\n<h2>Modular ist, wie ein Kleidungsstück gebaut ist</h2>\n<p>Ein modulares Kleidungsstück besteht aus Modulen. Einzelne Elemente, die man verbindet und wieder löst.</p>\n<p>Ein Ärmel, der an ein Top geknöpft wird. Ein Top und ein Rock, die zusammen ein Kleid ergeben. Jedes Teil funktioniert allein und bekommt mit den anderen eine neue Bedeutung.</p>\n<p>Es ist nicht mehr nur ein Kleidungsstück. Es ist ein System.</p>\n<h2>Was soll man also wählen?</h2>\n<p>Gute Nachricht, man muss nicht wählen.</p>\n<p>Ein modulares Kleidungsstück ist fast immer auch wandelbar, denn man verändert es, indem man Elemente hinzufügt oder entfernt. Ein wandelbares Kleidungsstück ist aber nicht unbedingt modular. Eine Hose mit Tunnelzug lässt sich anpassen. Deshalb gehört sie noch lange nicht zu einem System.</p>\n<h2>Und bei DECLIC?</h2>\n<p>Bei DECLIC wollten wir beides.</p>\n<p>Jedes Teil ist für sich allein wandelbar. <a href=\"/DE-CH/products/top-1-wh\">TOP 1</a> lässt sich in beide Richtungen tragen. <a href=\"/DE-CH/products/bottom-1\">BOTTOM 1</a> wechselt von einem ausgestellten zu einem geraden Schnitt. <a href=\"/DE-CH/products/bottom-3-wh\">BOTTOM 3</a> wird zum Rock oder zur Shorts.</p>\n<p>Und alle Teile sind modular. Sie werden mit nickelfreien Druckknöpfen miteinander verbunden. Die <a href=\"/DE-CH/collections/sleeves\">Ärmel</a> kommen an die <a href=\"/DE-CH/collections/tops\">Tops</a>, Tops und <a href=\"/DE-CH/collections/bottoms\">Unterteile</a> ergeben Kleider.</p>\n<p>Das Ergebnis? 9 Teile, mehr als 200 Outfits.</p>\n<h2>Warum ist das wichtig?</h2>\n<p>Weil jede neue Art, ein Teil zu tragen, ein Kleidungsstück weniger zum Kaufen bedeutet.</p>\n<p>Je wandelbarer und modularer eine Garderobe ist, desto länger hält sie. Und eine Garderobe, die lange hält, ist die Grundlage für eine verantwortungsvollere Mode.</p>\n<p>Mehr dazu in unserem <a href=\"/DE-CH/pages/modular-fashion-guide\">Leitfaden zur modularen Mode</a>.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Modulare oder wandelbare Kleidung, was ist der Unterschied? | DECLIC"
+      },
+      {
+       "key": "meta_description",
+       "value": "Modular und wandelbar ist nicht dasselbe. Das eine beschreibt, was ein Kleidungsstück kann, das andere, wie es gebaut ist. Erklärt von DECLIC."
+      }
+     ],
+     "it": [
+      {
+       "key": "title",
+       "value": "Modulare o trasformabile, qual è la differenza?"
+      },
+      {
+       "key": "body_html",
+       "value": "<p>Modulare. Trasformabile.</p>\n<p>Due parole che usiamo spesso come se volessero dire la stessa cosa. Eppure non è così.</p>\n<p>Allora, il tuo capo è modulare, trasformabile… o tutti e due?</p>\n<h2>Trasformabile è ciò che un capo sa fare</h2>\n<p>Un capo trasformabile si adatta. Lo indossi in un modo, poi in un altro.</p>\n<p>Pensa a un top reversibile, che si porta con lo scollo davanti o dietro. Oppure a una blusa che si porta aperta come un gilet, poi chiusa come un top. Il pezzo resta lo stesso, ma la sua forma cambia.</p>\n<p>È la stessa idea di un divano trasformabile. Un oggetto, più usi.</p>\n<h2>Modulare è come un capo è costruito</h2>\n<p>Un capo modulare è fatto di moduli. Elementi separati, che si uniscono e si staccano.</p>\n<p>Una manica che si attacca a un top. Un top e una gonna che formano un abito. Ogni pezzo esiste da solo, e acquista un nuovo senso insieme agli altri.</p>\n<p>Non è più solo un capo. È un sistema.</p>\n<h2>Allora, quale scegliere?</h2>\n<p>Buona notizia, non serve scegliere.</p>\n<p>Un capo modulare è quasi sempre trasformabile, perché lo cambi aggiungendo o togliendo elementi. Ma un capo trasformabile non è per forza modulare. Un pantalone con il cordino in vita si può regolare. Non per questo fa parte di un sistema.</p>\n<h2>E da DECLIC?</h2>\n<p>Da DECLIC abbiamo voluto entrambe le cose.</p>\n<p>Ogni pezzo è trasformabile da solo. Il <a href=\"/IT-CH/products/top-1-wh\">TOP 1</a> si indossa nei due sensi. Il <a href=\"/IT-CH/products/bottom-1\">BOTTOM 1</a> passa da un taglio svasato a un taglio dritto. Il <a href=\"/IT-CH/products/bottom-3-wh\">BOTTOM 3</a> diventa gonna o short.</p>\n<p>E tutti i pezzi sono modulari. Si uniscono tra loro con bottoni a pressione senza nichel. Le <a href=\"/IT-CH/collections/sleeves\">maniche</a> si aggiungono ai <a href=\"/IT-CH/collections/tops\">top</a>, i top e i <a href=\"/IT-CH/collections/bottoms\">pezzi sotto</a> formano abiti.</p>\n<p>Il risultato? 9 pezzi, più di 200 outfit.</p>\n<h2>Perché è importante?</h2>\n<p>Perché ogni nuovo modo di indossare un pezzo è un capo in meno da comprare.</p>\n<p>Più un guardaroba è trasformabile e modulare, più dura nel tempo. E un guardaroba che dura è la base di una moda più responsabile.</p>\n<p>Per saperne di più, leggi la nostra <a href=\"/IT-CH/pages/modular-fashion-guide\">guida alla moda modulare</a>.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Abbigliamento modulare o trasformabile, qual è la differenza? | DECLIC"
+      },
+      {
+       "key": "meta_description",
+       "value": "Modulare e trasformabile non sono la stessa cosa. Uno dice cosa sa fare un capo, l'altro come è costruito. Spiegato da DECLIC."
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/Page/730187923805",
+     "handle": "elena-picci-founder-declic",
+     "body": "<p><strong>Elena Picci is an expert in corporate responsibility and sustainability.</strong> She holds a master's degree in sustainable management from Bocconi University in Milan and has worked for TAG Heuer, Fendi, Gucci and Burberry. In 2023, she founded DECLIC in Lausanne, a Swiss sustainable modular fashion brand.</p>\n<h2>Her work</h2>\n<p>Elena builds CSR strategies and writes sustainability reports. She calculates the carbon footprint of sites and carries out life cycle assessments of products. She helps suppliers move towards more sustainable criteria, prepares audits and leads certifications such as EcoVadis, the Responsible Jewellery Council and FSC.</p>\n<h2>Consultant and speaker</h2>\n<p>Alongside this, Elena supports companies in their CSR approach. In June 2022, Etam invited her as an expert during its We Care week to talk about sustainable fashion. Her remarks were reported by the ATS news agency, including <a href=\"https://www.rtn.ch/rtn/Actualite/economie/20220610-Etam-mise-sur-la-transparence-et-vise-la-Suisse-alemanique.html\" target=\"_blank\" rel=\"noopener\">on RTN</a> (in French).</p>\n<h2>From expertise to DECLIC</h2>\n<p>With DECLIC, Elena's goal is to raise awareness of eco-design and to show that it is possible to do more with less. To discover the key milestones of the brand, read <a href=\"/pages/declic-story\">the DECLIC story</a>.</p>",
+     "fr": [
+      {
+       "key": "title",
+       "value": "Qui est derrière DECLIC ?"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>Elena Picci est experte en responsabilité d'entreprise et en développement durable.</strong> Diplômée d'un master en management durable de l'Université Bocconi de Milan, elle a travaillé pour TAG Heuer, Fendi, Gucci et Burberry. En 2023, elle fonde DECLIC à Lausanne, une marque suisse de mode durable, modulable et modulaire.</p>\n<h2>Son métier au quotidien</h2>\n<p>Elena construit des stratégies RSE et rédige des rapports de durabilité. Elle calcule l'empreinte carbone des sites et réalise des analyses de cycle de vie des produits. Elle accompagne les fournisseurs vers des critères plus durables, prépare les audits et pilote des certifications comme EcoVadis, le Responsible Jewellery Council et le FSC.</p>\n<h2>Consultante et speaker</h2>\n<p>En parallèle, Elena aide les entreprises dans leur démarche RSE. En juin 2022, Etam l'invite comme experte lors de sa semaine We Care pour parler de mode durable. Ses propos sont repris par l'agence ATS, notamment <a href=\"https://www.rtn.ch/rtn/Actualite/economie/20220610-Etam-mise-sur-la-transparence-et-vise-la-Suisse-alemanique.html\" target=\"_blank\" rel=\"noopener\">sur RTN</a>.</p>\n<h2>De l'expertise à DECLIC</h2>\n<p>Avec DECLIC, l'objectif d'Elena est de sensibiliser à l'écoconception et de montrer qu'il est possible de faire plus avec moins. Pour découvrir les grandes étapes de la marque, lisez <a href=\"/pages/declic-story\">l'histoire de DECLIC</a>.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Qui est derrière DECLIC ?"
+      },
+      {
+       "key": "meta_description",
+       "value": "Experte en développement durable passée par TAG Heuer, Fendi, Gucci et Burberry, Elena Picci a fondé DECLIC à Lausanne en 2023, une marque suisse de mode modulable et modulaire."
+      }
+     ],
+     "de": [
+      {
+       "key": "title",
+       "value": "Wer steht hinter DECLIC?"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>Elena Picci ist Expertin für Unternehmensverantwortung und Nachhaltigkeit.</strong> Sie hat einen Master in nachhaltigem Management der Universität Bocconi in Mailand und arbeitete für TAG Heuer, Fendi, Gucci und Burberry. 2023 gründet sie in Lausanne DECLIC, eine Schweizer Marke für nachhaltige modulare Mode.</p>\n<h2>Ihre Arbeit</h2>\n<p>Elena entwickelt CSR Strategien und verfasst Nachhaltigkeitsberichte. Sie berechnet den CO2 Fussabdruck von Standorten und erstellt Ökobilanzen von Produkten. Sie begleitet Lieferanten hin zu nachhaltigeren Kriterien, bereitet Audits vor und leitet Zertifizierungen wie EcoVadis, den Responsible Jewellery Council und FSC.</p>\n<h2>Beraterin und Speakerin</h2>\n<p>Daneben begleitet Elena Unternehmen bei ihren CSR Vorhaben. Im Juni 2022 lud Etam sie als Expertin zu seiner We Care Woche ein, um über nachhaltige Mode zu sprechen. Ihre Aussagen wurden von der Nachrichtenagentur ATS aufgegriffen, unter anderem <a href=\"https://www.rtn.ch/rtn/Actualite/economie/20220610-Etam-mise-sur-la-transparence-et-vise-la-Suisse-alemanique.html\" target=\"_blank\" rel=\"noopener\">auf RTN</a> (auf Französisch).</p>\n<h2>Von der Expertise zu DECLIC</h2>\n<p>Mit DECLIC möchte Elena für Ökodesign sensibilisieren und zeigen, dass man mit weniger mehr erreichen kann. Die wichtigsten Etappen der Marke findest du in <a href=\"/pages/declic-story\">der Geschichte von DECLIC</a>.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Wer steht hinter DECLIC?"
+      },
+      {
+       "key": "meta_description",
+       "value": "Die Nachhaltigkeitsexpertin Elena Picci arbeitete für TAG Heuer, Fendi, Gucci und Burberry und gründete 2023 in Lausanne DECLIC, eine Schweizer Marke für modulare Mode."
+      }
+     ],
+     "it": [
+      {
+       "key": "title",
+       "value": "Chi c'è dietro DECLIC?"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>Elena Picci è esperta di responsabilità d'impresa e sviluppo sostenibile.</strong> Laureata con un master in management sostenibile all'Università Bocconi di Milano, ha lavorato per TAG Heuer, Fendi, Gucci e Burberry. Nel 2023 fonda DECLIC a Losanna, un brand svizzero di moda modulare e sostenibile.</p>\n<h2>Il suo lavoro</h2>\n<p>Elena costruisce strategie CSR e redige report di sostenibilità. Calcola l'impronta di carbonio dei siti e realizza analisi del ciclo di vita dei prodotti. Accompagna i fornitori verso criteri più sostenibili, prepara gli audit e guida certificazioni come EcoVadis, il Responsible Jewellery Council e FSC.</p>\n<h2>Consulente e speaker</h2>\n<p>Parallelamente, Elena accompagna le aziende nel loro percorso CSR. Nel giugno 2022 Etam la invita come esperta durante la sua settimana We Care per parlare di moda sostenibile. Le sue parole sono state riprese dall'agenzia ATS, anche <a href=\"https://www.rtn.ch/rtn/Actualite/economie/20220610-Etam-mise-sur-la-transparence-et-vise-la-Suisse-alemanique.html\" target=\"_blank\" rel=\"noopener\">su RTN</a> (in francese).</p>\n<h2>Dall'esperienza a DECLIC</h2>\n<p>Con DECLIC, l'obiettivo di Elena è sensibilizzare all'eco-design e dimostrare che è possibile fare di più con meno. Per scoprire le tappe principali del brand, leggi <a href=\"/pages/declic-story\">la storia di DECLIC</a>.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Chi c'è dietro DECLIC?"
+      },
+      {
+       "key": "meta_description",
+       "value": "Esperta di sostenibilità con esperienze da TAG Heuer, Fendi, Gucci e Burberry, Elena Picci ha fondato DECLIC a Losanna nel 2023, un brand svizzero di moda modulare."
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/Page/730188054877",
+     "handle": "declic-story",
+     "body": "<p><strong>DECLIC was born from a simple idea, wearing more with less.</strong> Here are the key milestones of the Swiss sustainable modular fashion brand, founded in Lausanne by <a href=\"/pages/elena-picci-founder-declic\">Elena Picci</a>.</p>\n<h2>2020, the idea</h2>\n<p>During Covid, Elena watched a report on the French expression \"c'est une autre paire de manches\" (literally, \"that's another pair of sleeves\"). It recalls a time when people changed the sleeves of their garments to vary their outfits. Elena then imagined a wardrobe of modular pieces that transform and connect.</p>\n<h2>2023, DECLIC is founded</h2>\n<p>Elena founded DECLIC in Lausanne.</p>\n<h2>November 2025, the first collection launched at Garderobes Geneva</h2>\n<p>DECLIC launched its first collection at the Garderobes event in Geneva, with a fashion show on 22 November. The organisers presented it as the first brand to explore this level of modularity in sustainable fashion.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/DSF9979.jpg?v=1796988238&amp;width=1200\" alt=\"Elena Picci and her dog Micia at the DECLIC stand during Garderobes in Geneva\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Founder &amp; happiness manager. Elena Picci and Micia at Garderobes, Geneva, November 2025. Photo @zk_image</figcaption></figure>\n<h2>January 2026, CIFF in Copenhagen</h2>\n<p>DECLIC took part in CIFF, the Copenhagen International Fashion Fair.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/IMG_0725.heic?v=1796990754&amp;width=1200&amp;format=pjpg\" alt=\"The DECLIC stand at CIFF in Copenhagen\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">The DECLIC stand at CIFF, Copenhagen, January 2026</figcaption></figure>\n<h2>February 2026, Zurich Fashion Week and the Gstaad Palace</h2>\n<p>The brand took part in Zurich Fashion Week, then opened a pop-up at the Gstaad Palace.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/7491AF0B-E8DC-4DC1-BD98-6020C0FBC29F.jpg?v=1796990872&amp;width=1200\" alt=\"The DECLIC space at Zurich Fashion Week\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">The DECLIC space at Zurich Fashion Week, February 2026</figcaption></figure>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/IMG_1101.heic?v=1796990951&amp;width=1200&amp;format=pjpg\" alt=\"The DECLIC pop-up at the Gstaad Palace\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">The DECLIC pop-up at the Gstaad Palace, February 2026</figcaption></figure>\n<h2>April 2026, the new website and the 3D configurator at Bongénie Lausanne</h2>\n<p>On 30 April, DECLIC presented its new website at the Bongénie Café in Lausanne. The website offers a <a href=\"/pages/configurator\">3D configurator</a>, which lets you build your outfit piece by piece and see the result in three dimensions. The same month, the online magazine Socialize published an article about the brand, <a href=\"https://socialize-magazine.ch/declic-la-marque-suisse-qui-permet-de-porter-plus-avec-moins/\" target=\"_blank\" rel=\"noopener\">\"DECLIC, the Swiss brand that lets you wear more with less\"</a> (in French).</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/DECLIC_7.jpg?v=1796991192&amp;width=1200\" alt=\"Presentation of the new DECLIC website at Bongénie Lausanne\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Presentation of the new website at Bongénie Lausanne, 30 April 2026. Photo Salomé Billato</figcaption></figure>\n<h2>June 2026, DECLIC in Femina</h2>\n<p>DECLIC was featured in Femina magazine, on page 51. <a href=\"https://www.instagram.com/p/DZ9v3ZbjFno/\" target=\"_blank\" rel=\"noopener\">See the post on Instagram</a>.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/DSC01139.jpg?v=1796987857&amp;width=1200\" alt=\"The June 2026 issue of Femina magazine, which features DECLIC\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Femina, June 2026</figcaption></figure>\n<h2>November 2026 to January 2027, a pop-up store at WE ARE in Lausanne</h2>\n<p>DECLIC opened a pop-up store at WE ARE, on Place Saint-François in Lausanne. The media outlet mood <a href=\"https://www.yourmood.net/en/blogs/news/declic-mode-modulable-we-are-lausanne\" target=\"_blank\" rel=\"noopener\">published an article about the brand</a>.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/bdc709e3-76af-4e0e-874a-f33ad7790de3.jpg?v=1796991546&amp;width=1200\" alt=\"The DECLIC window display at WE ARE in Lausanne\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">The DECLIC window display at WE ARE, Lausanne</figcaption></figure>\n<p>To meet the woman behind the brand, read <a href=\"/pages/elena-picci-founder-declic\">our article about Elena Picci</a>.</p>",
+     "fr": [
+      {
+       "key": "title",
+       "value": "L'histoire de DECLIC, une marque suisse de mode modulable et modulaire"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>DECLIC est née d'une idée simple, porter plus avec moins.</strong> Voici les grandes étapes de la marque suisse de mode durable, modulable et modulaire, fondée à Lausanne par <a href=\"/pages/elena-picci-founder-declic\">Elena Picci</a>.</p>\n<h2>2020, l'idée</h2>\n<p>Pendant le Covid, Elena regarde un reportage sur l'expression « c'est une autre paire de manches ». Elle rappelle l'époque où l'on changeait les manches de ses vêtements pour varier ses tenues. Elena imagine alors une garde-robe de pièces modulables et modulaires, qui se transforment et s'assemblent.</p>\n<h2>2023, la création de DECLIC</h2>\n<p>Elena fonde DECLIC à Lausanne.</p>\n<h2>Novembre 2025, le lancement de la première collection à Garderobes Genève</h2>\n<p>DECLIC lance sa première collection lors de l'événement Garderobes à Genève, avec un défilé le 22 novembre. Les organisateurs la présentent comme la première marque à explorer ce niveau de modularité dans la mode durable.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/DSF9979.jpg?v=1796988238&width=1200\" alt=\"Elena Picci et sa chienne Micia au stand DECLIC lors de Garderobes à Genève\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Founder &amp; happiness manager. Elena Picci et Micia à Garderobes, Genève, novembre 2025. Photo @zk_image</figcaption></figure>\n<h2>Janvier 2026, CIFF à Copenhague</h2>\n<p>DECLIC participe à CIFF, le salon international de la mode de Copenhague.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/IMG_0725.heic?v=1796990754&width=1200&format=pjpg\" alt=\"Le stand DECLIC à CIFF, Copenhague\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Le stand DECLIC à CIFF, Copenhague, janvier 2026</figcaption></figure>\n<h2>Février 2026, la Zurich Fashion Week et le Gstaad Palace</h2>\n<p>La marque participe à la Zurich Fashion Week, puis ouvre un pop-up au Gstaad Palace.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/7491AF0B-E8DC-4DC1-BD98-6020C0FBC29F.jpg?v=1796990872&width=1200\" alt=\"L'espace DECLIC à la Zurich Fashion Week\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">L'espace DECLIC à la Zurich Fashion Week, février 2026</figcaption></figure>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/IMG_1101.heic?v=1796990951&width=1200&format=pjpg\" alt=\"Le pop-up DECLIC au Gstaad Palace\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Le pop-up DECLIC au Gstaad Palace, février 2026</figcaption></figure>\n<h2>Avril 2026, le nouveau site et le configurateur 3D au Bongénie de Lausanne</h2>\n<p>Le 30 avril, DECLIC présente son nouveau site au Bongénie Café de Lausanne. Le site propose un <a href=\"/pages/configurator\">configurateur 3D</a>, qui permet de composer sa tenue pièce par pièce et de voir le résultat en trois dimensions. Le même mois, le magazine en ligne Socialize consacre un article à la marque, <a href=\"https://socialize-magazine.ch/declic-la-marque-suisse-qui-permet-de-porter-plus-avec-moins/\" target=\"_blank\" rel=\"noopener\">« DECLIC, la marque suisse qui permet de porter plus avec moins »</a>.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/DECLIC_7.jpg?v=1796991192&width=1200\" alt=\"Présentation du nouveau site DECLIC au Bongénie de Lausanne\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Présentation du nouveau site au Bongénie de Lausanne, 30 avril 2026. Photo Salomé Billato</figcaption></figure>\n<h2>Juin 2026, DECLIC dans Femina</h2>\n<p>DECLIC est présentée dans le magazine Femina, à la page 51. <a href=\"https://www.instagram.com/p/DZ9v3ZbjFno/\" target=\"_blank\" rel=\"noopener\">Voir la publication sur Instagram</a>.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/DSC01139.jpg?v=1796987857&width=1200\" alt=\"Le magazine Femina de juin 2026, qui présente DECLIC\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Femina, juin 2026</figcaption></figure>\n<h2>De novembre 2026 à janvier 2027, une boutique éphémère chez WE ARE à Lausanne</h2>\n<p>DECLIC s'installe dans une boutique éphémère chez WE ARE, place Saint-François à Lausanne. Le média mood <a href=\"https://www.yourmood.net/en/blogs/news/declic-mode-modulable-we-are-lausanne\" target=\"_blank\" rel=\"noopener\">consacre un article à la marque</a>.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/bdc709e3-76af-4e0e-874a-f33ad7790de3.jpg?v=1796991546&width=1200\" alt=\"La vitrine DECLIC chez WE ARE à Lausanne\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">La vitrine DECLIC chez WE ARE, Lausanne</figcaption></figure>\n<p>Pour découvrir la femme derrière la marque, lisez <a href=\"/pages/elena-picci-founder-declic\">notre article sur Elena Picci</a>.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "L'histoire de DECLIC, de l'idée en 2020 à la boutique éphémère de Lausanne"
+      },
+      {
+       "key": "meta_description",
+       "value": "De l'idée née pendant le Covid au lancement à Garderobes Genève, en passant par CIFF, la Zurich Fashion Week, le Gstaad Palace et Bongénie, les grandes étapes de DECLIC."
+      }
+     ],
+     "de": [
+      {
+       "key": "title",
+       "value": "Die Geschichte von DECLIC, einer Schweizer Marke für modulare Mode"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>DECLIC entstand aus einer einfachen Idee, mit weniger mehr tragen.</strong> Hier sind die wichtigsten Etappen der Schweizer Marke für nachhaltige modulare Mode, gegründet in Lausanne von <a href=\"/pages/elena-picci-founder-declic\">Elena Picci</a>.</p>\n<h2>2020, die Idee</h2>\n<p>Während Covid sieht Elena eine Reportage über die französische Redewendung «c'est une autre paire de manches», wörtlich «das ist ein anderes Paar Ärmel». Sie erinnert an die Zeit, in der man die Ärmel seiner Kleider wechselte, um seine Outfits zu variieren. Elena stellt sich daraufhin eine Garderobe aus modularen Teilen vor, die sich verwandeln und verbinden lassen.</p>\n<h2>2023, die Gründung von DECLIC</h2>\n<p>Elena gründet DECLIC in Lausanne.</p>\n<h2>November 2025, die Lancierung der ersten Kollektion an der Garderobes in Genf</h2>\n<p>DECLIC lanciert seine erste Kollektion an der Veranstaltung Garderobes in Genf, mit einer Modenschau am 22. November. Die Organisatoren stellen DECLIC als erste Marke vor, die Modularität in diesem Ausmass in der nachhaltigen Mode umsetzt.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/DSF9979.jpg?v=1796988238&width=1200\" alt=\"Elena Picci und ihre Hündin Micia am DECLIC Stand an der Garderobes in Genf\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Founder &amp; happiness manager. Elena Picci und Micia an der Garderobes, Genf, November 2025. Foto @zk_image</figcaption></figure>\n<h2>Januar 2026, CIFF in Kopenhagen</h2>\n<p>DECLIC nimmt an der CIFF teil, der internationalen Modemesse in Kopenhagen.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/IMG_0725.heic?v=1796990754&width=1200&format=pjpg\" alt=\"Der DECLIC Stand an der CIFF in Kopenhagen\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Der DECLIC Stand an der CIFF, Kopenhagen, Januar 2026</figcaption></figure>\n<h2>Februar 2026, Zurich Fashion Week und Gstaad Palace</h2>\n<p>Die Marke nimmt an der Zurich Fashion Week teil und eröffnet danach einen Pop-up im Gstaad Palace.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/7491AF0B-E8DC-4DC1-BD98-6020C0FBC29F.jpg?v=1796990872&width=1200\" alt=\"Der DECLIC Bereich an der Zurich Fashion Week\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Der DECLIC Bereich an der Zurich Fashion Week, Februar 2026</figcaption></figure>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/IMG_1101.heic?v=1796990951&width=1200&format=pjpg\" alt=\"Der DECLIC Pop-up im Gstaad Palace\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Der DECLIC Pop-up im Gstaad Palace, Februar 2026</figcaption></figure>\n<h2>April 2026, die neue Website und der 3D Konfigurator bei Bongénie Lausanne</h2>\n<p>Am 30. April stellt DECLIC seine neue Website im Bongénie Café in Lausanne vor. Die Website bietet einen <a href=\"/pages/configurator\">3D Konfigurator</a>, mit dem man sein Outfit Teil für Teil zusammenstellen und das Ergebnis dreidimensional sehen kann. Im selben Monat widmet das Onlinemagazin Socialize der Marke einen Artikel, <a href=\"https://socialize-magazine.ch/declic-la-marque-suisse-qui-permet-de-porter-plus-avec-moins/\" target=\"_blank\" rel=\"noopener\">«DECLIC, la marque suisse qui permet de porter plus avec moins»</a> (auf Französisch).</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/DECLIC_7.jpg?v=1796991192&width=1200\" alt=\"Präsentation der neuen DECLIC Website bei Bongénie Lausanne\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Präsentation der neuen Website bei Bongénie Lausanne, 30. April 2026. Foto Salomé Billato</figcaption></figure>\n<h2>Juni 2026, DECLIC in Femina</h2>\n<p>DECLIC wird im Magazin Femina auf Seite 51 vorgestellt. <a href=\"https://www.instagram.com/p/DZ9v3ZbjFno/\" target=\"_blank\" rel=\"noopener\">Beitrag auf Instagram ansehen</a>.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/DSC01139.jpg?v=1796987857&width=1200\" alt=\"Die Juni Ausgabe 2026 des Magazins Femina, in der DECLIC vorgestellt wird\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Femina, Juni 2026</figcaption></figure>\n<h2>November 2026 bis Januar 2027, ein Pop-up Store bei WE ARE in Lausanne</h2>\n<p>DECLIC eröffnet einen Pop-up Store bei WE ARE an der Place Saint-François in Lausanne. Das Medium mood <a href=\"https://www.yourmood.net/en/blogs/news/declic-mode-modulable-we-are-lausanne\" target=\"_blank\" rel=\"noopener\">widmet der Marke einen Artikel</a>.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/bdc709e3-76af-4e0e-874a-f33ad7790de3.jpg?v=1796991546&width=1200\" alt=\"Das DECLIC Schaufenster bei WE ARE in Lausanne\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Das DECLIC Schaufenster bei WE ARE, Lausanne</figcaption></figure>\n<p>Um die Frau hinter der Marke kennenzulernen, lies <a href=\"/pages/elena-picci-founder-declic\">unseren Artikel über Elena Picci</a>.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Die Geschichte von DECLIC, von der Idee 2020 bis zum Pop-up Store in Lausanne"
+      },
+      {
+       "key": "meta_description",
+       "value": "Von der Idee während Covid über die Lancierung an der Garderobes in Genf, CIFF, die Zurich Fashion Week, das Gstaad Palace und Bongénie, die wichtigsten Etappen von DECLIC."
+      }
+     ],
+     "it": [
+      {
+       "key": "title",
+       "value": "La storia di DECLIC, un brand svizzero di moda modulare"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>DECLIC è nato da un'idea semplice, indossare di più con meno.</strong> Ecco le tappe principali del brand svizzero di moda modulare e sostenibile, fondato a Losanna da <a href=\"/pages/elena-picci-founder-declic\">Elena Picci</a>.</p>\n<h2>2020, l'idea</h2>\n<p>Durante il Covid, Elena guarda un servizio sull'espressione francese «c'est une autre paire de manches», che in italiano si dice «è un altro paio di maniche». Ricorda l'epoca in cui si cambiavano le maniche dei vestiti per variare gli outfit. Elena immagina allora un guardaroba di capi modulari, che si trasformano e si assemblano.</p>\n<h2>2023, la nascita di DECLIC</h2>\n<p>Elena fonda DECLIC a Losanna.</p>\n<h2>Novembre 2025, il lancio della prima collezione a Garderobes Ginevra</h2>\n<p>DECLIC lancia la sua prima collezione durante l'evento Garderobes a Ginevra, con una sfilata il 22 novembre. Gli organizzatori lo presentano come il primo brand a esplorare questo livello di modularità nella moda sostenibile.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/DSF9979.jpg?v=1796988238&width=1200\" alt=\"Elena Picci e la sua cagnolina Micia allo stand DECLIC durante Garderobes a Ginevra\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Founder &amp; happiness manager. Elena Picci e Micia a Garderobes, Ginevra, novembre 2025. Foto @zk_image</figcaption></figure>\n<h2>Gennaio 2026, CIFF a Copenaghen</h2>\n<p>DECLIC partecipa a CIFF, la fiera internazionale della moda di Copenaghen.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/IMG_0725.heic?v=1796990754&width=1200&format=pjpg\" alt=\"Lo stand DECLIC a CIFF, Copenaghen\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Lo stand DECLIC a CIFF, Copenaghen, gennaio 2026</figcaption></figure>\n<h2>Febbraio 2026, la Zurich Fashion Week e il Gstaad Palace</h2>\n<p>Il brand partecipa alla Zurich Fashion Week, poi apre un pop-up al Gstaad Palace.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/7491AF0B-E8DC-4DC1-BD98-6020C0FBC29F.jpg?v=1796990872&width=1200\" alt=\"Lo spazio DECLIC alla Zurich Fashion Week\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Lo spazio DECLIC alla Zurich Fashion Week, febbraio 2026</figcaption></figure>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/IMG_1101.heic?v=1796990951&width=1200&format=pjpg\" alt=\"Il pop-up DECLIC al Gstaad Palace\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Il pop-up DECLIC al Gstaad Palace, febbraio 2026</figcaption></figure>\n<h2>Aprile 2026, il nuovo sito e il configuratore 3D da Bongénie Losanna</h2>\n<p>Il 30 aprile, DECLIC presenta il suo nuovo sito al Bongénie Café di Losanna. Il sito offre un <a href=\"/pages/configurator\">configuratore 3D</a>, che permette di comporre il proprio outfit capo per capo e di vedere il risultato in tre dimensioni. Nello stesso mese, la rivista online Socialize dedica un articolo al brand, <a href=\"https://socialize-magazine.ch/declic-la-marque-suisse-qui-permet-de-porter-plus-avec-moins/\" target=\"_blank\" rel=\"noopener\">«DECLIC, la marque suisse qui permet de porter plus avec moins»</a> (in francese).</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/DECLIC_7.jpg?v=1796991192&width=1200\" alt=\"Presentazione del nuovo sito DECLIC da Bongénie Losanna\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Presentazione del nuovo sito da Bongénie Losanna, 30 aprile 2026. Foto Salomé Billato</figcaption></figure>\n<h2>Giugno 2026, DECLIC su Femina</h2>\n<p>DECLIC viene presentato nella rivista Femina, a pagina 51. <a href=\"https://www.instagram.com/p/DZ9v3ZbjFno/\" target=\"_blank\" rel=\"noopener\">Vedi il post su Instagram</a>.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/DSC01139.jpg?v=1796987857&width=1200\" alt=\"Il numero di giugno 2026 della rivista Femina, che presenta DECLIC\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">Femina, giugno 2026</figcaption></figure>\n<h2>Da novembre 2026 a gennaio 2027, un temporary store da WE ARE a Losanna</h2>\n<p>DECLIC apre un temporary store da WE ARE, in place Saint-François a Losanna. Il media mood <a href=\"https://www.yourmood.net/en/blogs/news/declic-mode-modulable-we-are-lausanne\" target=\"_blank\" rel=\"noopener\">dedica un articolo al brand</a>.</p>\n<figure><img src=\"https://cdn.shopify.com/s/files/1/1006/9609/7117/files/bdc709e3-76af-4e0e-874a-f33ad7790de3.jpg?v=1796991546&width=1200\" alt=\"La vetrina DECLIC da WE ARE a Losanna\" loading=\"lazy\" style=\"width:100%;height:auto\"><figcaption style=\"font-size:0.85em;opacity:0.7;padding-top:0.5em\">La vetrina DECLIC da WE ARE, Losanna</figcaption></figure>\n<p>Per conoscere la donna dietro il brand, leggi <a href=\"/pages/elena-picci-founder-declic\">il nostro articolo su Elena Picci</a>.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "La storia di DECLIC, dall'idea del 2020 al temporary store di Losanna"
+      },
+      {
+       "key": "meta_description",
+       "value": "Dall'idea nata durante il Covid al lancio a Garderobes Ginevra, passando per CIFF, la Zurich Fashion Week, il Gstaad Palace e Bongénie, le tappe principali di DECLIC."
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/Page/730246480221",
+     "handle": "modular-fashion-vs-capsule-wardrobe",
+     "body": "<p><strong>They are often confused, yet they don't work the same way.</strong> The capsule wardrobe and modular fashion share the same goal, wearing more with less. But one is based on choosing garments, the other on how they are designed.</p>\n<h2>What is a capsule wardrobe?</h2>\n<p>A capsule wardrobe brings together a small number of essential garments that are easy to combine. The idea appeared in London in the 1970s with Susie Faux, then became popular in 1985 with Donna Karan's \"Seven Easy Pieces\" collection. You choose timeless basics in a few colours and combine them.</p>\n<h2>What is modular fashion?</h2>\n<p>Modular fashion goes further. Each piece is designed to transform and connect with the others. You don't just change the combinations, you change the shape of the garment itself, its cut or its length. To learn more, read our <a href=\"/pages/modular-fashion-guide\">modular fashion guide</a>.</p>\n<h2>The real differences</h2>\n<ul>\n<li>\n<strong>The number of outfits.</strong> A capsule wardrobe allows many combinations, but each garment keeps its shape. With the 9 DECLIC pieces, you can create more than 200 outfits.</li>\n<li>\n<strong>The garment itself.</strong> In a capsule, trousers stay trousers. At DECLIC, <a href=\"/products/bottom-3-wh\">BOTTOM 3</a> becomes a skirt or shorts, and <a href=\"/products/top-2-wh\">TOP 2</a> is worn open as a vest or closed as a top.</li>\n<li>\n<strong>The connection.</strong> DECLIC pieces attach to each other with nickel-free press studs. A top and a bottom form a dress. A sleeve is added to a top.</li>\n<li>\n<strong>The starting point.</strong> A capsule is often built from what you already own. A modular wardrobe is built piece by piece, starting for example with <a href=\"/products/premier-declic\">Premier DECLIC</a>, which gives six looks on its own.</li>\n</ul>\n<h2>Can you combine the two?</h2>\n<p>Yes, and it's actually a good idea. Modular pieces fit very well into a capsule wardrobe and multiply its possibilities, without adding more garments.</p>\n<h2>Which one is more sustainable?</h2>\n<p>Both reduce the number of garments you buy, and modular fashion adds one advantage, a single garment replaces several. But neither is sustainable on its own. What makes the difference is the whole picture, the material, the origin, the lifespan of the garment and respect for people throughout the supply chain. At DECLIC, the pieces are made of TENCEL™, OEKO-TEX® certified and made in Portugal by a partner who shares the brand's values.</p>\n<h2>Frequently asked questions</h2>\n<p><strong>What goes into a capsule wardrobe?</strong> There is no fixed rule. A capsule might, for example, include two pairs of trousers, a skirt, three or four tops, a jacket and a coat, in a few colours that go well together.</p>\n<p><strong>How many pieces for a DECLIC modular wardrobe?</strong> One is enough to start. The full collection has 9 pieces.</p>\n<p><strong>How can I try the combinations?</strong> The <a href=\"/pages/configurator\">3D configurator</a> lets you build your outfit online, piece by piece.</p>",
+     "fr": [
+      {
+       "key": "title",
+       "value": "Mode modulaire ou garde-robe capsule, quelle différence ?"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>On les confond souvent, et pourtant elles ne fonctionnent pas de la même façon.</strong> La garde-robe capsule et la mode modulaire partagent le même but, porter plus avec moins. Mais l'une repose sur le choix des vêtements, l'autre sur leur conception.</p>\n<h2>Qu'est-ce qu'une garde-robe capsule ?</h2>\n<p>Une garde-robe capsule réunit un petit nombre de vêtements essentiels, faciles à associer entre eux. L'idée apparaît à Londres dans les années 1970 avec Susie Faux, puis se popularise en 1985 avec la collection « Seven Easy Pieces » de Donna Karan. On choisit des basiques intemporels, dans quelques couleurs, et on les combine.</p>\n<h2>Qu'est-ce que la mode modulaire ?</h2>\n<p>La mode modulable et modulaire va plus loin. Chaque pièce est pensée pour se transformer et s'assembler avec les autres. On ne change pas seulement les associations, on change la forme même du vêtement, sa coupe ou sa longueur. Pour en savoir plus, lisez notre <a href=\"/pages/modular-fashion-guide\">guide de la mode modulaire</a>.</p>\n<h2>Les vraies différences</h2>\n<ul>\n<li><strong>Le nombre de tenues.</strong> Une garde-robe capsule permet de nombreuses associations, mais chaque vêtement garde sa forme. Avec les 9 pièces DECLIC, on crée plus de 200 tenues.</li>\n<li><strong>Le vêtement lui-même.</strong> Dans une capsule, un pantalon reste un pantalon. Chez DECLIC, <a href=\"/products/bottom-3-wh\">BOTTOM 3</a> devient une jupe ou un short, et <a href=\"/products/top-2-wh\">TOP 2</a> se porte ouvert comme une veste ou fermé comme un top.</li>\n<li><strong>L'assemblage.</strong> Les pièces DECLIC s'attachent entre elles par des boutons-pression sans nickel. Un top et un bas forment une robe. Une manche s'ajoute à un top.</li>\n<li><strong>Le point de départ.</strong> Une capsule se construit souvent avec ce qu'on a déjà. Un vestiaire modulaire se construit pièce par pièce, en commençant par exemple par <a href=\"/products/premier-declic\">Premier DECLIC</a>, qui donne à lui seul six looks.</li>\n</ul>\n<h2>Peut-on combiner les deux ?</h2>\n<p>Oui, et c'est même une bonne idée. Des pièces modulaires s'intègrent très bien dans une garde-robe capsule et multiplient ses possibilités, sans ajouter de vêtements.</p>\n<h2>Laquelle est la plus durable ?</h2>\n<p>Les deux réduisent le nombre de vêtements achetés, et la mode modulaire ajoute un avantage, un seul vêtement en remplace plusieurs. Mais aucune des deux n'est durable à elle seule. Ce qui fait la différence, c'est l'ensemble, la matière, la provenance, la durée de vie du vêtement et le respect des personnes tout au long de la chaîne de fabrication. Chez DECLIC, les pièces sont en TENCEL™, certifiées OEKO-TEX® et fabriquées au Portugal par un partenaire qui partage les valeurs de la marque.</p>\n<h2>Questions fréquentes</h2>\n<p><strong>Que met-on dans une garde-robe capsule ?</strong> Il n'existe pas de règle fixe. Une capsule peut par exemple réunir deux pantalons, une jupe, trois ou quatre hauts, une veste et un manteau, dans quelques couleurs qui vont bien ensemble.</p>\n<p><strong>Combien de pièces pour un vestiaire modulaire DECLIC ?</strong> Une seule suffit pour commencer. La collection complète compte 9 pièces.</p>\n<p><strong>Comment essayer les combinaisons ?</strong> Le <a href=\"/pages/configurator\">configurateur 3D</a> permet de composer sa tenue en ligne, pièce par pièce.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Mode modulaire ou garde-robe capsule, quelle différence ?"
+      },
+      {
+       "key": "meta_description",
+       "value": "Garde-robe capsule ou mode modulable et modulaire, quelles différences ? Origines, nombre de tenues, pièces qui se transforment et durabilité, tout comprendre avec DECLIC."
+      }
+     ],
+     "de": [
+      {
+       "key": "title",
+       "value": "Modulare Mode oder Capsule Wardrobe, was ist der Unterschied?"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>Sie werden oft verwechselt und funktionieren doch ganz unterschiedlich.</strong> Die Capsule Wardrobe und die modulare Mode verfolgen dasselbe Ziel, mit weniger mehr tragen. Doch die eine beruht auf der Auswahl der Kleidung, die andere auf ihrem Design.</p>\n<h2>Was ist eine Capsule Wardrobe?</h2>\n<p>Eine Capsule Wardrobe besteht aus wenigen, gut kombinierbaren Basisteilen. Die Idee entstand in den 1970er Jahren in London mit Susie Faux und wurde 1985 mit Donna Karans Kollektion «Seven Easy Pieces» bekannt. Man wählt zeitlose Basics in wenigen Farben und kombiniert sie.</p>\n<h2>Was ist modulare Mode?</h2>\n<p>Modulare Mode geht weiter. Jedes Teil ist so gestaltet, dass es sich verwandeln und mit den anderen verbinden lässt. Man ändert nicht nur die Kombinationen, sondern die Form des Kleidungsstücks selbst, seinen Schnitt oder seine Länge. Mehr dazu in unserem <a href=\"/pages/modular-fashion-guide\">Leitfaden zur modularen Mode</a>.</p>\n<h2>Die wirklichen Unterschiede</h2>\n<ul>\n<li><strong>Die Anzahl der Outfits.</strong> Eine Capsule Wardrobe erlaubt viele Kombinationen, doch jedes Teil behält seine Form. Mit den 9 DECLIC Teilen entstehen über 200 Outfits.</li>\n<li><strong>Das Kleidungsstück selbst.</strong> In einer Capsule bleibt eine Hose eine Hose. Bei DECLIC wird <a href=\"/products/bottom-3-wh\">BOTTOM 3</a> zum Rock oder zur Shorts, und <a href=\"/products/top-2-wh\">TOP 2</a> wird offen als Weste oder geschlossen als Top getragen.</li>\n<li><strong>Die Verbindung.</strong> Die DECLIC Teile werden mit nickelfreien Druckknöpfen miteinander verbunden. Ein Top und ein Unterteil werden zum Kleid. Ein Ärmel wird an ein Top angefügt.</li>\n<li><strong>Der Anfang.</strong> Eine Capsule entsteht oft aus dem, was man schon besitzt. Eine modulare Garderobe wächst Teil für Teil, zum Beispiel beginnend mit <a href=\"/products/premier-declic\">Premier DECLIC</a>, das allein sechs Looks ergibt.</li>\n</ul>\n<h2>Kann man beides kombinieren?</h2>\n<p>Ja, und das ist sogar eine gute Idee. Modulare Teile passen sehr gut in eine Capsule Wardrobe und vervielfachen ihre Möglichkeiten, ohne zusätzliche Kleidung.</p>\n<h2>Was ist nachhaltiger?</h2>\n<p>Beide reduzieren die Anzahl gekaufter Kleidungsstücke, und modulare Mode bietet einen zusätzlichen Vorteil, ein einziges Teil ersetzt mehrere. Doch keine von beiden ist für sich allein nachhaltig. Entscheidend ist das Gesamtbild, das Material, die Herkunft, die Lebensdauer des Kleidungsstücks und der Respekt gegenüber den Menschen entlang der gesamten Lieferkette. Bei DECLIC bestehen die Teile aus TENCEL™, sind OEKO-TEX® zertifiziert und werden in Portugal von einem Partner hergestellt, der die Werte der Marke teilt.</p>\n<h2>Häufige Fragen</h2>\n<p><strong>Was gehört in eine Capsule Wardrobe?</strong> Es gibt keine feste Regel. Eine Capsule kann zum Beispiel zwei Hosen, einen Rock, drei oder vier Oberteile, eine Jacke und einen Mantel umfassen, in wenigen Farben, die gut zusammenpassen.</p>\n<p><strong>Wie viele Teile braucht eine modulare DECLIC Garderobe?</strong> Für den Anfang reicht ein einziges. Die komplette Kollektion umfasst 9 Teile.</p>\n<p><strong>Wie kann ich die Kombinationen ausprobieren?</strong> Mit dem <a href=\"/pages/configurator\">3D Konfigurator</a> stellst du dein Outfit online Teil für Teil zusammen.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Modulare Mode oder Capsule Wardrobe, was ist der Unterschied?"
+      },
+      {
+       "key": "meta_description",
+       "value": "Capsule Wardrobe oder modulare Mode, was sind die Unterschiede? Ursprung, Anzahl der Outfits, wandelbare Teile und Nachhaltigkeit, erklärt von DECLIC."
+      }
+     ],
+     "it": [
+      {
+       "key": "title",
+       "value": "Moda modulare o guardaroba capsule, qual è la differenza?"
+      },
+      {
+       "key": "body_html",
+       "value": "<p><strong>Vengono spesso confusi, eppure non funzionano allo stesso modo.</strong> Il guardaroba capsule e la moda modulare hanno lo stesso obiettivo, indossare di più con meno. Ma uno si basa sulla scelta dei capi, l'altra sul modo in cui sono progettati.</p>\n<h2>Che cos'è un guardaroba capsule?</h2>\n<p>Un guardaroba capsule riunisce pochi capi essenziali, facili da abbinare tra loro. L'idea nasce a Londra negli anni Settanta con Susie Faux e si diffonde nel 1985 con la collezione «Seven Easy Pieces» di Donna Karan. Si scelgono basici senza tempo, in pochi colori, e si combinano.</p>\n<h2>Che cos'è la moda modulare?</h2>\n<p>La moda modulare va oltre. Ogni capo è pensato per trasformarsi e assemblarsi con gli altri. Non si cambiano solo gli abbinamenti, si cambia la forma stessa del capo, il taglio o la lunghezza. Per saperne di più, leggi la nostra <a href=\"/pages/modular-fashion-guide\">guida alla moda modulare</a>.</p>\n<h2>Le vere differenze</h2>\n<ul>\n<li><strong>Il numero di outfit.</strong> Un guardaroba capsule permette molti abbinamenti, ma ogni capo mantiene la sua forma. Con i 9 capi DECLIC si creano più di 200 outfit.</li>\n<li><strong>Il capo stesso.</strong> In una capsule, un pantalone resta un pantalone. Da DECLIC, <a href=\"/products/bottom-3-wh\">BOTTOM 3</a> diventa una gonna o uno short, e <a href=\"/products/top-2-wh\">TOP 2</a> si indossa aperto come un gilet o chiuso come un top.</li>\n<li><strong>L'assemblaggio.</strong> I capi DECLIC si collegano tra loro con bottoni a pressione nickel-free. Un top e un pantalone formano un abito. Una manica si aggiunge a un top.</li>\n<li><strong>Il punto di partenza.</strong> Una capsule si costruisce spesso con ciò che si ha già. Un guardaroba modulare si costruisce capo dopo capo, iniziando per esempio con <a href=\"/products/premier-declic\">Premier DECLIC</a>, che da solo offre sei look.</li>\n</ul>\n<h2>Si possono combinare i due?</h2>\n<p>Sì, ed è anzi una buona idea. I capi modulari si inseriscono molto bene in un guardaroba capsule e ne moltiplicano le possibilità, senza aggiungere altri vestiti.</p>\n<h2>Quale dei due è più sostenibile?</h2>\n<p>Entrambi riducono il numero di capi acquistati, e la moda modulare aggiunge un vantaggio, un solo capo ne sostituisce diversi. Ma nessuno dei due è sostenibile da solo. Ciò che fa la differenza è l'insieme, il materiale, la provenienza, la durata del capo e il rispetto delle persone lungo tutta la filiera. Da DECLIC, i capi sono in TENCEL™, certificati OEKO-TEX® e prodotti in Portogallo da un partner che condivide i valori del brand.</p>\n<h2>Domande frequenti</h2>\n<p><strong>Cosa mettere in un guardaroba capsule?</strong> Non esiste una regola fissa. Una capsule può per esempio riunire due pantaloni, una gonna, tre o quattro top, una giacca e un cappotto, in pochi colori che stanno bene insieme.</p>\n<p><strong>Quanti capi per un guardaroba modulare DECLIC?</strong> Ne basta uno per iniziare. La collezione completa conta 9 capi.</p>\n<p><strong>Come provare le combinazioni?</strong> Il <a href=\"/pages/configurator\">configuratore 3D</a> permette di comporre il proprio outfit online, capo per capo.</p>"
+      },
+      {
+       "key": "meta_title",
+       "value": "Moda modulare o guardaroba capsule, qual è la differenza?"
+      },
+      {
+       "key": "meta_description",
+       "value": "Guardaroba capsule o moda modulare, quali sono le differenze? Origini, numero di outfit, capi che si trasformano e sostenibilità, spiegati da DECLIC."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
